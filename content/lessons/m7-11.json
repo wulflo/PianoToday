@@ -55,6 +55,14 @@
       "bodyEn": "A shell voicing reduces the chord to three notes: the root and the two guide tones, the third and the seventh. Step 1: read the root and choose a low octave, around C3. Step 2: in the right hand, play the third and the seventh; in a triad, the third and the fifth. Step 3: keep the guide tones near the middle of the keyboard and avoid very close intervals in the low register. Step 4: connect the chords with voice leading: keep the common tones and move the others by a semitone or a whole tone. Step 5: check that the third and seventh are present; without them the chord loses its colour. In C: Cmaj7 = C3 + E4 + B4; Am7 = A3 + C4 + G4; Dm7 = D3 + C4 + F4; G7 = G3 + F4 + B4. The guide order can change with the voice leading; what matters is that the root is at the bottom and the third and seventh are above. In a triad such as C major, the shell is C3 + E4 + G4."
     },
     {
+      "id": "sec.m7-11.curiosity",
+      "kind": "callout",
+      "titleEs": "El lead sheet no lo dice todo",
+      "titleEn": "A lead sheet does not say everything",
+      "bodyEs": "Error común: leer un lead sheet como si fuera la partitura completa. Da melodía, cifras y compás; el acompañamiento lo decidís vos. Primero el ritmo, después el voicing.",
+      "bodyEn": "Common mistake: reading a lead sheet as a full score. It gives melody, chord symbols and meter; you decide the accompaniment. Rhythm first, voicing after."
+    },
+    {
       "id": "sec.m7-11.practica",
       "kind": "text",
       "titleEs": "Cómo practicar un lead sheet en cinco pasos",

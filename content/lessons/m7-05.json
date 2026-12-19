@@ -693,6 +693,14 @@
       }
     },
     {
+      "id": "sec.m7-05.curiosity",
+      "kind": "callout",
+      "titleEs": "No corras el arpegio",
+      "titleEn": "Do not rush the arpeggio",
+      "bodyEs": "Error común: correr el arpegio para llegar antes al siguiente acorde. Cada nota tiene su lugar métrico: si se adelanta, el acorde suena apresurado. Contá el grupo en voz alta.",
+      "bodyEn": "Common mistake: rushing the arpeggio to reach the next chord early. Every note has its metric slot: if it jumps ahead, the chord sounds hurried. Count the group out loud."
+    },
+    {
       "id": "sec.m7-05.tempo",
       "kind": "text",
       "titleEs": "Tempo estable y conducción",

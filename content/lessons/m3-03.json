@@ -63,6 +63,14 @@
       "bodyEn": "Classification is not decided by counting semitones alone. A minor seventh can be a dissonance that resolves in a cadence or a stable colour in blues and jazz. A perfect fourth above the bass sounds tense because the bass defines the interval; the same fourth between two upper voices blends into the chord. Register, instrumentation and style also change perception. That is why the exercises do not ask whether an interval is good or bad, but which category best describes its function in tonal context."
     },
     {
+      "id": "sec.m3-03.curiosity",
+      "kind": "callout",
+      "titleEs": "La 4ª depende del contexto",
+      "titleEn": "The 4th depends on context",
+      "bodyEs": "La 4ª justa es la excepción: suena consonante sola, pero contra el bajo se trata como disonancia en el contrapunto estricto (Tinctoris, 1473). Depende del contexto, no solo del intervalo.",
+      "bodyEn": "The perfect 4th is the exception: it sounds consonant alone, but against the bass it is treated as a dissonance in strict counterpoint (Tinctoris, 1473). It depends on context, not just the interval."
+    },
+    {
       "id": "sec.m3-03.demo",
       "kind": "score",
       "titleEs": "Escuchá la tensión y el reposo",

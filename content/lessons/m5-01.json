@@ -71,6 +71,14 @@
       "bodyEn": "The pattern transposes to all twelve major keys: C, D♭, D, E♭, E, F, F♯, G, A♭, A, B♭ and B. Each has its relative minor: A, B♭, B, C, C♯, D, D♯, E, F, F♯, G and G♯. The exercises cover the twelve tonics and alternate major and minor, triads and sevenths. The key signature and spelling change, but the degrees and their qualities stay: if you know which third, fifth and seventh each degree asks for, you can build the chord in any key."
     },
     {
+      "id": "sec.m5-01.curiosity",
+      "kind": "callout",
+      "titleEs": "No todos son mayores",
+      "titleEn": "Not all of them are major",
+      "bodyEs": "Error común: suponer que todos los acordes diatónicos son mayores. En Do: I, IV y V mayores; ii, iii y vi menores; vii° disminuido. La calidad cambia con cada grado.",
+      "bodyEn": "Common mistake: assuming every diatonic chord is major. In C: I, IV and V major; ii, iii and vi minor; vii° diminished. Quality changes with each degree."
+    },
+    {
       "id": "sec.m5-01.demo-mayor",
       "kind": "score",
       "titleEs": "Escuchá los acordes diatónicos en Do mayor",

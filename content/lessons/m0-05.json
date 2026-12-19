@@ -42,6 +42,14 @@
       "bodyEn": "The eight areas are: 1) groups of two and three black keys; 2) note names with their octave (C4, A3); 3) reading in treble and bass clef; 4) steady pulse with a metronome; 5) intervals by size and quality; 6) major and minor scales in several keys; 7) basic triads and sevenths; 8) practice with measurable goals and logging. Answer with \"not yet\", \"with help or unsure\" or \"yes, without hesitation\". The result does not block access to the course."
     },
     {
+      "id": "sec.m0-05.etymology",
+      "kind": "callout",
+      "titleEs": "De dónde viene «diagnóstico»",
+      "titleEn": "Where “diagnostic” comes from",
+      "bodyEs": "«Diagnóstico» viene del griego diagnōstikós, «capaz de distinguir»: dia- («a través») + gignōskein («conocer»). Por eso este test no califica: solo distingue dónde estás para elegir por dónde empezar.",
+      "bodyEn": "“Diagnostic” comes from Greek diagnōstikós, “able to distinguish”: dia- (“through”) + gignōskein (“to know”). That is why this test does not grade you: it only distinguishes where you are so you can choose where to start."
+    },
+    {
       "id": "sec.m0-05.bands",
       "kind": "callout",
       "titleEs": "Cómo leer el resultado",

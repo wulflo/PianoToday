@@ -1,6 +1,6 @@
 ---
 name: Lecciones y módulos
-description: Revisar que las lecciones de los módulos de Piano Today estén detalladas y completas —esquema Zod, ES/EN, objetivos, secciones, ejercicios, tarea de teclado con demo y digitación, glosario y coherencia habilidad↔ejercicio— distinguiendo fallos duros de excepciones documentadas; usar al añadir o auditar una lección, un módulo o el índice de contenido.
+description: Revisar que las lecciones de los módulos de Piano Today estén detalladas y completas —esquema Zod, ES/EN, objetivos, secciones, ejercicios, tarea de teclado con demo y digitación, glosario, curiosidades dosificadas (Sistema A2) y coherencia habilidad↔ejercicio— distinguiendo fallos duros de excepciones documentadas; usar al añadir o auditar una lección, un módulo o el índice de contenido.
 ---
 
 # Lecciones y módulos — revisión de completitud
@@ -46,7 +46,36 @@ Revisa estos puntos uno por uno y reporta por ID de lección con un `path` tipo 
 7. **Coherencia habilidad↔ejercicio**: una `skillId` de la lección sin entradas en `src/content/exercise-index.json` deja la sugerencia vacía. Hoy 5 skills sin ejercicios: `skill.posture`, `skill.practice-planning`, `skill.course-orientation`, `skill.self-observation`, `skill.improvisation` (todas de autoevaluación/técnica).
 8. **Tipos de sección**: 131 secciones `score` frente a 6 `audio`; una lección de oído sin sección `audio` ni ejercicio de dictado es sospechosa. `LessonPlayer.tsx` separa secciones `exercise` y crea pestañas `content`/`exercises`/`task` (`persistKey=lesson:<id>:tabs`): comprueba que las tres pestañas tengan contenido cuando la lección no es una excepción.
 
-## 4. Cómo revisar
+## 4. Curiosidades, efemérides y trucos (Sistema A2)
+
+Cuando se pida enriquecer lecciones con datos históricos o trucos: la investigación y las fuentes las cubre `investigacion-foros`; aquí están el sitio, el límite y la verificación.
+
+**Sistema A2 (anti-anhedonia y anti-déficit atencional)**:
+
+1. **Una idea por bloque**: ≤ 3 frases y ≤ 240 caracteres de `bodyEs`; si no cabe, es otra sección.
+2. **Gancho o recompensa**: abre una pregunta al inicio o llega tras un ejercicio resuelto; nunca entre la instrucción y la tarea de teclado.
+3. **Novedad sin ruido**: 1 dato por lección y de tipo distinto al de las dos lecciones vecinas (historia → truco → error común → ciencia → escucha).
+4. **Victoria temprana**: el primer ejercicio llega en ≤ 2 minutos; el dato no sustituye la práctica.
+5. **Cambio de modalidad**: leer → oír → tocar → responder; una lección de 3+ secciones no puede ser solo texto.
+6. **Cierre abierto sin manipulación**: pregunta o «escucha esto», sin rachas, culpa ni notificaciones ansiosas.
+
+**Heurístico de elección**: `npx tsx scripts/suggest-lesson-complements.ts` puntúa cada lección (señales de título, resumen, objetivos, secciones y habilidades; bonus por audio, partitura y ejercicios) y penaliza repetir el tipo de las dos lecciones anteriores. Propone, no obliga: sin fuente verificada, la lección se queda sin dato.
+
+**Dónde va hoy**:
+
+- `LessonSchema` no tiene campo propio de curiosidad: se escribe como sección `kind:'callout'` (o `text`) con `titleEs/En` y `bodyEs/En`.
+- `glossary` solo admite términos italianos del enum (`ITALIAN_TERM_VALUES`); un truco o una efeméride no van ahí.
+- Un campo nuevo (`curiosity`/`trivia`) es cambio de esquema: exige ADR, checklist y migrar los 79 JSON; no se hace desde una skill.
+- Efeméride ligada al día: el contenido es estático y no conoce la fecha de hoy. Usa hechos atemporales o aniversarios redondos.
+
+**Verificación al revisar**:
+
+- Cada dato con URL o cita; efeméride con dos fuentes o marcada «según X».
+- ES/EN con la misma idea y longitud comparable; en lección publicada `titleEn/bodyEn` son obligatorios.
+- Cobertura en tabla `módulo → lecciones con dato / 79`; las excepciones se reportan como `note` y no se inventan datos para completar.
+- Coste de atención: el dato no debe subir la lectura por encima de `minutes` ni cortar una tarea de teclado.
+
+## 5. Cómo revisar
 
 1. Leer el módulo en `content/modules.json` y la lección en `content/lessons/mX-YY.json`; contrastar con `src/content/lessons.ts` (`LESSON_ID_PATTERN`, `loadLesson`) y `src/content/localize.ts` (`pickLocalized`: si falta EN cae al ES; las listas solo se usan si tienen la misma longitud).
 2. Ejecutar el gate duro y los tests de la lección (`tests/content-mX-YY.test.ts` existe para cada una). El estándar de referencia es `tests/content-m5-01.test.ts` (12 tonalidades, conceptos ES/EN, 2 demos con MIDI exacto, 12 ejercicios con respuesta canónica, tarea con `demoScore`); `tests/content-m2-12.test.ts` muestra una aceptación más débil, no el patrón a copiar.
@@ -54,7 +83,7 @@ Revisa estos puntos uno por uno y reporta por ID de lección con un `path` tipo 
 4. Comprobar el renderizado: `src/pages/LessonPage.tsx` (bloqueo/desbloqueo, `computeLessonUnlocks`, botón «Completar»), `src/components/LessonPlayer.tsx`, `KeyboardTask.tsx`, `ExercisePlayer.tsx`. Si la lección está bloqueada, revisa también el ajuste `unlockAllLessons` (`SettingsPanel.tsx`, `src/state/settings.tsx`).
 5. Si se añade contenido, regenerar los índices con `npm run index:content` (**escribe** `src/content/*.json`) y verificar que el diff incluye ambos archivos.
 
-## 5. Comandos
+## 6. Comandos
 
 ```bash
 npm run validate:content          # solo lectura; 9/79/720/67/28
@@ -68,7 +97,7 @@ npm run build                     # incluye validate:content; ESCRIBE dist/
 
 Precaución: `npm run index:content`, `npm run estado` y `npm run build` escriben archivos; para una auditoría read-only usa `validate:content`, `typecheck`, `npx vitest run` y lectura directa de `content/`.
 
-## 6. Formato del informe
+## 7. Formato del informe
 
 Para cada hallazgo: `lección · ruta:campo · evidencia concreta · clasificación`. Usa `error` (no publicable o experiencia rota), `warning` (laguna pedagógica sin excepción documentada) y `note` (excepción aceptada o precisión). Cierra con el recuento por módulo y con las verificaciones humanas pendientes: `docs/CHECKLIST.md` mantiene `F7-023 [~]` en curso y `F6-054 [ ]` (pruebas manuales de hardware/Safari/iOS/Android, solo las cierra un usuario).
 
@@ -81,4 +110,5 @@ Para cada hallazgo: `lección · ruta:campo · evidencia concreta · clasificaci
 | Esquemas | `src/schemas/content.ts`, `course-index.ts`, `exercise-index.ts`, `skill.ts` |
 | Render y progreso | `src/pages/LessonPage.tsx`, `src/components/LessonPlayer.tsx`, `src/state/lesson-progress.ts`, `src/state/course-progress.ts` |
 | Decisiones e inventario | `docs/DECISIONES.md` (ADR-029, ADR-044), `docs/CHECKLIST.md`, `docs/LOG.md` |
+| Curiosidades y referencias | skill `investigacion-foros` → «Investigación para contenido pedagógico» |
 | Mapa técnico | skill `estructure` → `references/Estructure.md` |

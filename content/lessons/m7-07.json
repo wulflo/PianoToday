@@ -1465,6 +1465,14 @@
       }
     },
     {
+      "id": "sec.m7-07.curiosity",
+      "kind": "callout",
+      "titleEs": "Por qué «walking»",
+      "titleEn": "Why “walking”",
+      "bodyEs": "«Walking bass» describe lo que hace: cuatro negras por compás que «caminan» por grados y arpegios del acorde. El término nació en el jazz de los años 20, no en la música clásica.",
+      "bodyEn": "“Walking bass” describes what it does: four quarter notes per bar that “walk” through steps and chord arpeggios. The term was born in 1920s jazz, not in classical music."
+    },
+    {
       "id": "sec.m7-07.ejemplo",
       "kind": "text",
       "titleEs": "Un ejemplo original: Caminata en Do",

@@ -31,6 +31,14 @@
       "bodyEn": "The harmonic minor scale is built like the natural minor scale but with the seventh degree raised by a semitone. That raise creates a leading tone that pulls the melody toward the tonic. The interval between the sixth degree and the raised seventh is an augmented second, which gives the harmonic minor its particular color."
     },
     {
+      "id": "sec.m2-05.curiosity",
+      "kind": "callout",
+      "titleEs": "Truco: subí el 7º",
+      "titleEn": "Trick: raise the 7th",
+      "bodyEs": "Truco: la menor armónica sube el 7º grado un semitono (Sol → Sol♯): aparece la sensible y, con ella, la segunda aumentada entre Fa y Sol♯.",
+      "bodyEn": "Trick: harmonic minor raises the 7th degree by a semitone (G → G♯): the leading tone appears and, with it, the augmented second between F and G♯."
+    },
+    {
       "id": "sec.m2-05.twelve",
       "kind": "text",
       "titleEs": "Las doce tonalidades con séptimo elevado",

@@ -66,6 +66,14 @@
       "bodyEn": "When the symbol carries a slash, the note after the slash is the bass. To build the voicing, put that note first and stack the remaining chord tones above it in the order that corresponds to the inversion. If the bass is a chord tone, the result is an inversion and you can check it by counting its degree: Cmaj7/E is first inversion because E is the third; Cmaj7/G is second because G is the fifth; Cmaj7/B is third because B is the seventh. If the bass does not belong to the chord, the result is a hybrid, such as C/D, and the complete chord is stacked above the bass. In both cases, the indicated bass must be the lowest note of the voicing."
     },
     {
+      "id": "sec.m4-11.curiosity",
+      "kind": "callout",
+      "titleEs": "De dónde vienen 6 y 6/4",
+      "titleEn": "Where 6 and 6/4 come from",
+      "bodyEs": "El cifrado de inversiones viene del bajo cifrado: 6 (3ª y 6ª sobre el bajo) para la 1ª inversión; 6/4 (4ª y 6ª) para la 2ª. Escuchá el mismo acorde desde otro bajo.",
+      "bodyEn": "Inversion figures come from figured bass: 6 (3rd and 6th above the bass) for 1st inversion; 6/4 (4th and 6th) for 2nd. Listen to the same chord from another bass."
+    },
+    {
       "id": "sec.m4-11.demo",
       "kind": "score",
       "titleEs": "Do maj7 en sus cuatro posiciones",

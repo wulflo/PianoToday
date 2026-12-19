@@ -55,6 +55,14 @@
       "bodyEn": "The training is organised in three listening modes. In ascending mode the distance from the first note to the second is heard, which sounds more acute. In descending mode the distance from the highest note to the lowest is heard and the same distance sounds different when named. In harmonic mode both notes sound at once, like two voices or members of a chord; there the interval quality is heard between the notes, not along a line."
     },
     {
+      "id": "sec.m3-05.curiosity",
+      "kind": "callout",
+      "titleEs": "Anclá cada intervalo a una canción",
+      "titleEn": "Anchor each interval to a song",
+      "bodyEs": "Error común: depender de «suena parecido». Anclá cada intervalo a una canción y cantala: 2ª = «Frère Jacques», 5ª = «Estrellita», 8ª = «Over the Rainbow». Después nombrá, no adivines.",
+      "bodyEn": "Common mistake: relying on “it sounds similar”. Anchor each interval to a song and sing it: 2nd = “Frère Jacques”, 5th = “Twinkle”, octave = “Over the Rainbow”. Then name it, do not guess."
+    },
+    {
       "id": "sec.m3-05.demo",
       "kind": "score",
       "titleEs": "La tercera mayor: Do4 y Mi4",

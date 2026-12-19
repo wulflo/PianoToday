@@ -1449,6 +1449,14 @@
       }
     },
     {
+      "id": "sec.m7-06.curiosity",
+      "kind": "callout",
+      "titleEs": "Le puso el nombre otro",
+      "titleEn": "Someone else gave it the name",
+      "bodyEs": "El bajo de Alberti lleva el nombre de Domenico Alberti (1710-1740), que lo usó muchísimo. No lo inventó: el patrón 1-5-3-5 ya aparecía en otros tecladistas.",
+      "bodyEn": "The Alberti bass is named after Domenico Alberti (1710-1740), who used it heavily. He did not invent it: the 1-5-3-5 pattern already appeared in other keyboard music."
+    },
+    {
       "id": "sec.m7-06.ejemplo",
       "kind": "text",
       "titleEs": "Un ejemplo original: Estudio en Do",

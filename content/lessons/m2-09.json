@@ -53,6 +53,14 @@
       "bodyEn": "The C minor pentatonic takes the notes C, D, G, A, and C: the tonic, third, fifth, seventh, and octave. By omitting the second and the sixth you lose the tension typical of classical minor and get an open, singable sound."
     },
     {
+      "id": "sec.m2-09.curiosity",
+      "kind": "callout",
+      "titleEs": "Las negras ya son pentatónicas",
+      "titleEn": "The black keys are already pentatonic",
+      "bodyEs": "Las cinco teclas negras forman una pentatónica de Fa♯ mayor (Fa♯-Sol♯-La♯-Do♯-Re♯). Por eso improvisar solo en negras suena consonante; Chopin lo usó en el Estudio Op. 10 n.º 5, «Black Key».",
+      "bodyEn": "The five black keys form an F♯ major pentatonic (F♯-G♯-A♯-C♯-D♯). That is why improvising only on black keys sounds consonant; Chopin used it in his Étude Op. 10 No. 5, “Black Key”."
+    },
+    {
       "id": "sec.m2-09.score",
       "kind": "score",
       "titleEs": "Escala pentatónica mayor de Do",

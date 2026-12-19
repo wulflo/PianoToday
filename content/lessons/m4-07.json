@@ -65,6 +65,14 @@
       "bodyEn": "To go from Latin to American notation, split the symbol at the slash, translate only the first note and the bass note, and leave the suffix and the slash untouched. To go back, do the same in reverse. Do7 → C7, Solm → Gm and Do7/Solm → C7/Gm. In the other direction, C7/Gm → Do7/Solm. Watch out for three traps: Do/Mi is not Do m7, because the slash sets the bass and the m means minor; Latin notation often writes Do m7 with a space, but this course writes Dom7 without one so the slash is not confusing; and the American letter B is Si, not “be”, so B♭ is Si♭. Accidentals can be written with a glyph (♭, ♯) or ASCII (b, #): conversion normalises to the glyph, but answers accept both forms."
     },
     {
+      "id": "sec.m4-07.curiosity",
+      "kind": "callout",
+      "titleEs": "B no siempre es Si",
+      "titleEn": "B is not always Si",
+      "bodyEs": "Error común: creer que B es siempre Si. En cifrado americano B = Si; en notación alemana B = Si♭ y H = Si natural. La b cuadrada medieval dejó esa huella.",
+      "bodyEn": "Common mistake: thinking B is always Si. In American notation B = Si; in German notation B = Si♭ and H = Si natural. The medieval square b left that trace."
+    },
+    {
       "id": "sec.m4-07.demo",
       "kind": "score",
       "titleEs": "Ocho acordes y sus dos cifrados",

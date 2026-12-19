@@ -33,6 +33,14 @@
       "bodyEn": "Every major key has a relative minor: the sixth degree of the major scale, a minor third below. The relative minor shares the key signature with the major, not the tonic: it uses the same notes, but its tonic is different. The difference between major and minor is the third: major has a major third, minor has a minor third. Two keys with the same tonic in different modes are called parallel keys: they share the tonic, but not the key signature or the character."
     },
     {
+      "id": "sec.m2-03.curiosity",
+      "kind": "callout",
+      "titleEs": "Truco: relativa y homónima",
+      "titleEn": "Trick: relative and parallel",
+      "bodyEs": "Truco: la relativa menor está una tercera menor abajo del mayor (Do → La) y comparte su armadura. La homónima cambia de modo conservando la tónica (Do mayor → Do menor).",
+      "bodyEn": "Trick: the relative minor is a minor third below the major (C → A) and shares its signature. The parallel minor changes mode while keeping the tonic (C major → C minor)."
+    },
+    {
       "id": "sec.m2-03.pairs",
       "kind": "text",
       "titleEs": "Los doce pares",

@@ -55,6 +55,14 @@
       "bodyEn": "The trill alternates the main note with the upper note quickly and ends on the main note. The mordent drops once to the lower note and returns at once to the main note. The turn circles the main note: upper, main, lower, main. The appoggiatura leans on a neighbour note, upper or lower, before resolving to the main note, and takes part of its value; that is why it is played on the beat and not before it. In all four cases it is best to study the written-out realisation with normal notes and a slow metronome first, and only then speed up without losing clarity."
     },
     {
+      "id": "sec.m6-06.curiosity",
+      "kind": "callout",
+      "titleEs": "Los adornos caen en el pulso",
+      "titleEn": "Ornaments land on the beat",
+      "bodyEs": "En el Barroco la apoyatura se toca en el tiempo fuerte, no antes: roba duración a la nota principal. Escuchá el trino: C. P. E. Bach insistía en empezar con la nota superior.",
+      "bodyEn": "In the Baroque the appoggiatura is played on the beat, not before: it takes duration from the main note. Listen to the trill: C. P. E. Bach insisted on starting on the upper note."
+    },
+    {
       "id": "sec.m6-06.demo-trino",
       "kind": "score",
       "titleEs": "Demo: trino",

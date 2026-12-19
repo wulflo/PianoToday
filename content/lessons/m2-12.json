@@ -235,6 +235,14 @@
       }
       },
     {
+      "id": "sec.m2-12.curiosity",
+      "kind": "callout",
+      "titleEs": "Escalera y dedos",
+      "titleEn": "Ladder and fingers",
+      "bodyEs": "«Escala» viene del latín scala («escalera»): subir y bajar peldaños de notas. «Digitación» viene de digitus («dedo»). La misma raíz da «digital».",
+      "bodyEn": "“Scale” comes from Latin scala (“ladder”): climbing up and down note steps. “Fingering” comes from digitus (“finger”). The same root gives “digital”."
+    },
+    {
       "id": "sec.m2-12.thumb-warning",
       "kind": "callout",
       "titleEs": "Error frecuente: cruzar el pulgar por debajo",

@@ -71,6 +71,14 @@
       "bodyEn": "Count four beats per bar and group in fours: 1-2-3-4, 2-2-3-4, 3-2-3-4, 4-2-3-4 for the first phrase. At bar 9, V7 opens the last phrase and the turnaround in bar 12 sends you back to 1. Listen to the two demos: the first is the basic mould in C and the second is a quick change in G. Notice when IV7 appears: in the basic version it waits until bar 5; in the quick change it enters in bar 2."
     },
     {
+      "id": "sec.m5-06.curiosity",
+      "kind": "callout",
+      "titleEs": "De dónde viene «blues»",
+      "titleEn": "Where “blues” comes from",
+      "bodyEs": "«Blues» viene de «blue devils», la melancolía del inglés del siglo XVII. La música convirtió ese malestar en forma: 12 compases, 4+4+4.",
+      "bodyEn": "“Blues” comes from “blue devils”, the melancholy of 17th-century English. The music turned that unease into form: 12 bars, 4+4+4."
+    },
+    {
       "id": "sec.m5-06.demo-basic",
       "kind": "score",
       "titleEs": "Demo: blues básico en Do mayor",

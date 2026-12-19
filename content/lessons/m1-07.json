@@ -281,6 +281,14 @@
       }
     },
     {
+      "id": "sec.m1-07.curiosity",
+      "kind": "callout",
+      "titleEs": "Escuchá: ritmo puntillado",
+      "titleEn": "Listen: dotted rhythm",
+      "bodyEs": "Escuchá la obertura de la Suite orquestal n.º 1 de Bach (BWV 1066): la obertura francesa empieza con ritmo puntillado, un impulso largo-corto que luego se imita en fuga.",
+      "bodyEn": "Listen to the opening of Bach's Orchestral Suite No. 1 (BWV 1066): a French overture begins with dotted rhythm, a long-short impulse that then turns imitative."
+    },
+    {
       "id": "sec.m1-07.simple-vs-compound",
       "kind": "callout",
       "titleEs": "Simple y compuesto: la misma palabra, distinto nivel",

@@ -319,6 +319,14 @@
       "bodyEn": "This score has three measures that we call A, B and A. If it is played as written, the order is A B A. If A were between repeat signs, it would be written once and the performer would repeat it: the audible order would still be A B A. Jumps such as D.C. or D.S. let you build longer orders, for example A B C A B, without rewriting the sections."
     },
     {
+      "id": "sec.m1-11.curiosity",
+      "kind": "callout",
+      "titleEs": "Escuchá: aria da capo",
+      "titleEn": "Listen: da capo aria",
+      "bodyEs": "Escuchá un aria da capo de Handel: forma A-B-A. Al volver la A, el cantante no repite: ornamenta. El da capo era lucimiento, no copia.",
+      "bodyEn": "Listen to a da capo aria by Handel: A-B-A form. When A returns, the singer does not repeat it: they ornament it. The da capo was display, not copy."
+    },
+    {
       "id": "sec.m1-11.recipes",
       "kind": "callout",
       "titleEs": "Recetas para reconstruir el orden",

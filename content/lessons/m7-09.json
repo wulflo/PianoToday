@@ -441,6 +441,14 @@
       }
     },
     {
+      "id": "sec.m7-09.curiosity",
+      "kind": "callout",
+      "titleEs": "Leé por grupos",
+      "titleEn": "Read in groups",
+      "bodyEs": "A primera vista se lee por grupos, no nota por nota: mirá un compás adelante y dejá que la mano llegue. Es como leer una frase: reconocés palabras, no letras.",
+      "bodyEn": "Sight-reading works in groups, not note by note: look one bar ahead and let the hand arrive. It is like reading a sentence: you recognise words, not letters."
+    },
+    {
       "id": "sec.m7-09.ejemplo",
       "kind": "text",
       "titleEs": "Un ejemplo original: Lectura en Do",

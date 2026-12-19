@@ -142,6 +142,14 @@
       }
     },
     {
+      "id": "sec.m0-01.listening",
+      "kind": "callout",
+      "titleEs": "Escuchá: Estrellita en Do mayor",
+      "titleEn": "Listen: Twinkle in C major",
+      "bodyEs": "Escuchá el tema de las Variaciones K. 265 de Mozart: es la melodía de «Estrellita» y, en Do mayor, se toca solo con teclas blancas. Las variaciones agregan teclas negras.",
+      "bodyEn": "Listen to the theme of Mozart's K. 265 Variations: it is the “Twinkle, Twinkle” tune and, in C major, it uses only white keys. The variations add black keys."
+    },
+    {
       "id": "sec.m0-01.callout",
       "kind": "callout",
       "titleEs": "Regla para ubicarte",

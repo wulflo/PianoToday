@@ -58,6 +58,14 @@
       "bodyEn": "The degrees of a scale are grouped into three musical functions: tonic, subdominant, and dominant. The tonic function is fulfilled by degrees I, III, and VI; the subdominant by IV (or ii in minor); and the dominant by V (or v in minor). The dominant function is what resolves the key: the harmony always waits for V to return to the tonic."
     },
     {
+      "id": "sec.m2-07.curiosity",
+      "kind": "callout",
+      "titleEs": "Tres funciones: T, S, D",
+      "titleEn": "Three functions: T, S, D",
+      "bodyEs": "Hugo Riemann (1893) redujo la armonía a tres funciones: tónica (T), subdominante (S) y dominante (D). Escuchá T-S-D-T y notá cómo la D pide volver a T.",
+      "bodyEn": "Hugo Riemann (1893) reduced harmony to three functions: tonic (T), subdominant (S) and dominant (D). Listen to T-S-D-T and notice how D asks to return to T."
+    },
+    {
       "id": "sec.m2-07.score",
       "kind": "score",
       "titleEs": "Acordes I y V en Do mayor",

@@ -63,6 +63,14 @@
       "bodyEn": "The quality depends on the semitones. Seconds, thirds, sixths and sevenths can be major or minor. Fourths, fifths, octaves and unisons are perfect. If an interval has one semitone more than its perfect or major version, it is augmented; if it has one semitone less than a perfect one, it is diminished; if it has two semitones less than a major one, it is diminished. With those facts: C-E is a major third (4 semitones), C-E flat a minor third (3), C-F a perfect fourth (5), F-B an augmented fourth (6), B-F a diminished fifth (6) and C-G a perfect fifth (7). The perfect octave has 12 semitones."
     },
     {
+      "id": "sec.m3-01.curiosity",
+      "kind": "callout",
+      "titleEs": "Cantidad no es semitonos",
+      "titleEn": "Number is not semitones",
+      "bodyEs": "Error común: contar semitonos para la cantidad. La cantidad se cuenta por nombres de nota (Do a Sol = 5ª) y la calidad por semitonos (7 = justa). Do-Sol♯ también es 5ª, pero aumentada.",
+      "bodyEn": "Common mistake: counting semitones for the number. The number counts letter names (C to G = 5th) and the quality counts semitones (7 = perfect). C-G♯ is also a 5th, but augmented."
+    },
+    {
       "id": "sec.m3-01.demo",
       "kind": "score",
       "titleEs": "La misma cantidad, distinta calidad",

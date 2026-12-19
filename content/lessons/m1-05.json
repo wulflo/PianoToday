@@ -287,6 +287,14 @@
       "bodyEn": "The metronome marks every beat with a click. Set it to 80 BPM and choose 2/4, 3/4 or 4/4: the first click of each measure sounds accented and the rest are softer. Count out loud along with the clicks and mark the first beat with a stronger tap on the table or the keyboard. If you rush or drag, don't speed up: lower the tempo and start counting again. The goal is not to play fast, but to keep the beats even and feel the accent without thinking about it."
     },
     {
+      "id": "sec.m1-05.curiosity",
+      "kind": "callout",
+      "titleEs": "La C no es de «common»",
+      "titleEn": "The C is not for “common”",
+      "bodyEs": "Error común: creer que la C de 4/4 significa «common». Es un círculo partido de la notación mensural: tiempo imperfecto (dos semibreves por breve). El nombre llegó después.",
+      "bodyEn": "Common mistake: thinking the C in 4/4 means “common”. It is a broken circle from mensural notation: imperfect time (two semibreves per breve). The name came later."
+    },
+    {
       "id": "sec.m1-05.marking",
       "kind": "callout",
       "titleEs": "Cómo marcar y completar",

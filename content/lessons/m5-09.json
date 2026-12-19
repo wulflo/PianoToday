@@ -71,6 +71,14 @@
       "bodyEn": "In a V7, the third is the leading tone and the seventh is the note that falls. In G7, the leading tone B rises to C and F falls to E. Those two resolutions are what make the tonic chord sound like a resting point rather than just another chord. If the leading tone falls or the seventh rises, the ear loses its direction. In inner voices the rules relax a little, but in the bass and the top voice they should be respected."
     },
     {
+      "id": "sec.m5-09.curiosity",
+      "kind": "callout",
+      "titleEs": "Encontrá el pivote",
+      "titleEn": "Find the pivot",
+      "bodyEs": "Truco: el pivote es un acorde que pertenece a las dos tonalidades. Do y Sol comparten Do, Mi menor, La menor y Sol: cualquiera sirve de puente antes de la nueva dominante.",
+      "bodyEn": "Trick: the pivot is a chord that belongs to both keys. C and G share C, E minor, A minor and G: any of them bridges to the new dominant."
+    },
+    {
       "id": "sec.m5-09.demo-modulacion",
       "kind": "score",
       "titleEs": "Demo: modulación de Do a Sol con Lam como pivote",

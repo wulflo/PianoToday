@@ -189,6 +189,14 @@
       }
     },
     {
+      "id": "sec.m1-08.curiosity",
+      "kind": "callout",
+      "titleEs": "Escuchá: ragtime sincopado",
+      "titleEn": "Listen: syncopated ragtime",
+      "bodyEs": "El ragtime de Scott Joplin hizo famosa la síncopa: «The Entertainer» (1902) lleva la mano derecha sincopada sobre un bajo regular, como un pulso que se ríe del acento.",
+      "bodyEn": "Scott Joplin's ragtime made syncopation famous: “The Entertainer” (1902) sets a syncopated right hand over a steady bass, a pulse that laughs at the accent."
+    },
+    {
       "id": "sec.m1-08.not-the-same",
       "kind": "callout",
       "titleEs": "Síncopa, contratiempo y anacrusa no son lo mismo",

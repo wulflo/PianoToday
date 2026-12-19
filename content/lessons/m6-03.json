@@ -47,6 +47,14 @@
       "bodyEn": "A rondo is built around a refrain, section A, which keeps coming back. Between its appearances come contrasting episodes, called B, C and so on. The basic scheme is ABACA, and in longer works it can reach ABACABA. What defines a rondo is not the number of sections but the constant alternation between the same refrain and ever-different episodes. In Beethoven’s “Für Elise” the main theme returns between the episodes, and Mozart’s “Rondo alla turca” is another public-domain example that is instantly recognisable. If after the contrast you hear new material twice without A coming back, it is probably not a rondo."
     },
     {
+      "id": "sec.m6-03.curiosity",
+      "kind": "callout",
+      "titleEs": "El tema que vuelve",
+      "titleEn": "The theme that returns",
+      "bodyEs": "Escuchá un rondó como ABACA: el tema A vuelve después de cada episodio. El nombre viene del francés rondeau («redondel»), la danza en rueda donde el estribillo se repetía.",
+      "bodyEn": "Listen to a rondo as ABACA: theme A returns after every episode. The name comes from French rondeau (“little circle”), the round dance whose refrain kept coming back."
+    },
+    {
       "id": "sec.m6-03.demo-rondo",
       "kind": "score",
       "titleEs": "Demo: rondó ABACA de quince compases",

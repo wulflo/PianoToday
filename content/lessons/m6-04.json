@@ -47,6 +47,14 @@
       "bodyEn": "Texture describes how the lines and chords sounding at the same time are combined. In monophony there is a single melodic line with no accompaniment: every instrument or voice plays the same melody, as in Gregorian chant. In homophony a main melody is supported by chords that move with the same rhythm, as in a hymn sung in four parts. In polyphony two or more independent melodic lines sound at once, each with its own contour, as in a canon, an invention or a fugue by Bach. All three classic examples are in the public domain."
     },
     {
+      "id": "sec.m6-04.curiosity",
+      "kind": "callout",
+      "titleEs": "Tres texturas, una raíz",
+      "titleEn": "Three textures, one root",
+      "bodyEs": "Las texturas se nombran con el griego phone («voz»): mono (una), homo (la misma), poli (muchas). Homofonía no es «una voz»: es una melodía con acompañamiento en bloque.",
+      "bodyEn": "Textures are named with Greek phone (“voice”): mono (one), homo (the same), poly (many). Homophony is not “one voice”: it is a melody with block accompaniment."
+    },
+    {
       "id": "sec.m6-04.demo-monofonia",
       "kind": "score",
       "titleEs": "Demo: monofonía, una sola línea",

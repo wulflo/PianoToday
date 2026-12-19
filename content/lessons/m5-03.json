@@ -71,6 +71,14 @@
       "bodyEn": "Tonal harmony usually moves through the functions in a recognisable order. The most common path leaves the tonic, passes through the subdominant and reaches the dominant before returning: T-S-D-T, as in I-IV-V-I. The direct T-D-T path, as in I-V-I, and replacing the tonic with vi, as in I-vi-IV-V, are also frequent. What does not change is the direction: the subdominant moves away from home and the dominant asks to return. Listen to the difference between the rest of I, the opening of IV and the tension of V resolving to I."
     },
     {
+      "id": "sec.m5-03.curiosity",
+      "kind": "callout",
+      "titleEs": "El eje de Rameau",
+      "titleEn": "Rameau's axis",
+      "bodyEs": "Rameau (1722) ordenó la armonía alrededor de la tónica: la dominante es su quinta arriba y la subdominante, su quinta abajo. Ese eje sigue explicando el T-S-D.",
+      "bodyEn": "Rameau (1722) organised harmony around the tonic: the dominant is a fifth above and the subdominant a fifth below. That axis still explains T-S-D."
+    },
+    {
       "id": "sec.m5-03.demo",
       "kind": "score",
       "titleEs": "T-S-D-T en Do mayor",

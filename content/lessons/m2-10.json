@@ -46,6 +46,14 @@
       "bodyEn": "The blues scale is built on the minor pentatonic of each key, so there is one per key: C blues, G blues, D blues, A blues, E blues, B blues, F♯ blues, F blues, E♭ blues, B♭ blues, F♭ blues, and D♭ blues. Each one shares the formula of the minor pentatonic of its key plus the lowered fifth."
     },
     {
+      "id": "sec.m2-10.curiosity",
+      "kind": "callout",
+      "titleEs": "La nota azul no es una tecla",
+      "titleEn": "The blue note is not a key",
+      "bodyEs": "Error común: creer que la nota azul es una tecla exacta. La 3ª del blues cantado cae entre la menor y la mayor; el piano la aproxima con ♭3 o ♭5 según el gesto.",
+      "bodyEn": "Common mistake: thinking the blue note is an exact key. The sung blues third lies between minor and major; the piano approximates it with ♭3 or ♭5 depending on the gesture."
+    },
+    {
       "id": "sec.m2-10.score",
       "kind": "score",
       "titleEs": "Escala de blues de Do",

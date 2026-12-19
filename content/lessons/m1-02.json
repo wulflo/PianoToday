@@ -165,6 +165,14 @@
       }
     },
     {
+      "id": "sec.m1-02.curiosity",
+      "kind": "callout",
+      "titleEs": "Las claves dibujan su letra",
+      "titleEn": "Clefs draw their letter",
+      "bodyEs": "Truco: la clave de sol es una G estilizada que abraza la línea de Sol; la de fa nace de una F y sus dos puntos rodean Fa. La forma señala la nota que nombra.",
+      "bodyEn": "Trick: the treble clef is a stylized G hugging the G line; the bass clef comes from an F and its two dots surround F. The shape points at the note it names."
+    },
+    {
       "id": "sec.m1-02.middle-c",
       "kind": "callout",
       "titleEs": "El Do central une las claves",

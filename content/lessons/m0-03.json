@@ -42,6 +42,14 @@
       "bodyEn": "Rest your hand on the keys as if you were holding a small ball: curved fingers, visible knuckles and the thumb resting on its side, not flattened. The wrist stays aligned with the forearm, without breaking up or down. The weight of the arm falls from the shoulder into the playing finger; the others stay close to the keys, without lifting like hooks. Fingering 1-2-3-4-5 corresponds to thumb, index, middle, ring and little finger."
     },
     {
+      "id": "sec.m0-03.mnemonic",
+      "kind": "callout",
+      "titleEs": "Truco: la mano en C",
+      "titleEn": "Trick: the C-shaped hand",
+      "bodyEs": "Truco (no es historia): formá una C con el pulgar y el índice, como si sostuvieras una pelota de tenis. Si la muñeca se dobla o el hombro sube, la mano dejó de estar relajada.",
+      "bodyEn": "Trick (not history): make a C with your thumb and index finger, as if holding a tennis ball. If your wrist bends or your shoulder rises, your hand is no longer relaxed."
+    },
+    {
       "id": "sec.m0-03.tension",
       "kind": "callout",
       "titleEs": "Señales de tensión",

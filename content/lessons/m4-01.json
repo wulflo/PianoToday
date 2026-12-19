@@ -47,6 +47,14 @@
       "bodyEn": "A triad is a three-note construction: the root, the third and the fifth, the 1-3-5 rule. The third, which sits a second above the root, defines the triad's quality: major when the distance is four semitones and minor when it is three. That is why the C major triad (C, E, G) and the C minor triad (C, Eb, G) share the same structure and only the third changes."
     },
     {
+      "id": "sec.m4-01.curiosity",
+      "kind": "callout",
+      "titleEs": "Menor no es «todo bemol»",
+      "titleEn": "Minor is not “everything flat”",
+      "bodyEs": "Error común: creer que el acorde menor es el mayor con todo bajado. Solo baja la 3ª: Do mayor Do-Mi-Sol; Do menor Do-Mi♭-Sol. La 5ª queda igual.",
+      "bodyEn": "Common mistake: thinking a minor chord is a major one with everything lowered. Only the 3rd is lowered: C major C-E-G; C minor C-E♭-G. The 5th stays the same."
+    },
+    {
       "id": "sec.m4-01.demo",
       "kind": "score",
       "titleEs": "Escuchá la tríada mayor y menor en bloque y arpegio",

@@ -71,6 +71,14 @@
       "bodyEn": "In minor the borrowing goes the other way: chords are taken from the parallel major. The best-known case is the Picardy third, the major tonic chord that ends a piece in minor: in C minor, a final C major. The major IV (in C minor, F major) is also borrowed, as are ii major or minor depending on context. These chords momentarily brighten the mode and are used to close or to prepare a change of colour."
     },
     {
+      "id": "sec.m5-08.curiosity",
+      "kind": "callout",
+      "titleEs": "Escuchá el iv prestado",
+      "titleEn": "Listen to the borrowed iv",
+      "bodyEs": "Escuchá el iv prestado: en Do mayor, Fa menor tiñe de melancolía sin cambiar de tonalidad. Es el intercambio modal más común; le siguen ♭VI y ♭VII.",
+      "bodyEn": "Listen to the borrowed iv: in C major, F minor adds melancholy without changing key. It is the most common modal interchange; ♭VI and ♭VII come next."
+    },
+    {
       "id": "sec.m5-08.demo-iv",
       "kind": "score",
       "titleEs": "Demo: iv-I en Do mayor",

@@ -419,6 +419,14 @@
       "bodyEn": "The metronome marks each pulse with a click and, if set to 4/4, accents the first beat of each measure. It helps you check whether you keep the tempo or speed up and slow down without noticing. Start at 60 BPM with accents on 1 and 3, count “1-2-3-4” and play one note per pulse for 16 pulses. If you finish together with the metronome, the tempo was steady; if you got ahead or behind, drop to 50 BPM and repeat. Steadiness is trained slowly first: playing eight even pulses at 60 BPM is more valuable than many uneven pulses at 120."
     },
     {
+      "id": "sec.m1-09.curiosity",
+      "kind": "callout",
+      "titleEs": "La ley de la medida",
+      "titleEn": "The law of measure",
+      "bodyEs": "«Metrónomo» es griego: metron («medida») + nomos («ley»). El término aparece en la patente de Maelzel de 1815; el aparato de péndulo ya existía.",
+      "bodyEn": "“Metronome” is Greek: metron (“measure”) + nomos (“law”). The term appears in Maelzel's 1815 patent; the pendulum device already existed."
+    },
+    {
       "id": "sec.m1-09.control",
       "kind": "callout",
       "titleEs": "El control de tempo es persistente",

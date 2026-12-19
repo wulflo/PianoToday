@@ -55,6 +55,14 @@
       "bodyEn": "A phrase is a complete musical idea, the unit the ear perceives as a thought with a beginning and an end. In tonal music it usually lasts four bars and ends with a cadence or at least a resting point. A phrase can be split into two two-bar semifrases: the first opens the idea and the second closes it. In the Classical period, the semifrase that poses the idea is called the antecedent and the one that answers, the consequent. An eight-bar melody usually contains two phrases, not one long idea."
     },
     {
+      "id": "sec.m6-01.curiosity",
+      "kind": "callout",
+      "titleEs": "El nombre que Wagner no usó",
+      "titleEn": "The name Wagner did not use",
+      "bodyEs": "«Leitmotiv» no es palabra de Wagner: él decía Hauptmotiv. El término se popularizó con la guía de Hans von Wolzogen (1876), que puso nombre a los motivos del Anillo.",
+      "bodyEn": "“Leitmotiv” is not Wagner's word: he said Hauptmotiv. The term became popular with Hans von Wolzogen's 1876 guide, which gave names to the Ring's motifs."
+    },
+    {
       "id": "sec.m6-01.demo-motivo",
       "kind": "score",
       "titleEs": "Demo: una melodía de ocho compases en cuatro motivos",

@@ -67,6 +67,14 @@
       "bodyEn": "With four notes, the seventh joins the third and the fifth. If the triad is major and the seventh is major, the chord is maj7: C-E-G-B. If the triad is major and the seventh is minor, it is a dominant 7: C-E-G-B♭. If the triad is minor and the seventh is minor, it is m7: C-E♭-G-B♭. If the triad is diminished and the seventh is minor, it is m7♭5, the half-diminished chord: C-E♭-G♭-B♭. If the triad is diminished and the seventh is diminished, it is dim7: C-E♭-G♭-B𝄫. The diminished seventh sits one semitone below the minor seventh and gives dim7 its symmetrical sound. The two pairs most often confused are maj7 with 7, which differ only in the seventh, and m7 with m7♭5, which differ only in the fifth. Listen to the third first, then the fifth and finally the seventh."
     },
     {
+      "id": "sec.m4-10.curiosity",
+      "kind": "callout",
+      "titleEs": "El bajo no es la fundamental",
+      "titleEn": "The bass is not the root",
+      "bodyEs": "Error común: juzgar la calidad por la nota más grave. Do/Mi sigue siendo Do mayor: la inversión cambia el bajo y el color, no la tónica. Buscá la fundamental antes de nombrar.",
+      "bodyEn": "Common mistake: judging quality by the lowest note. C/E is still C major: the inversion changes the bass and colour, not the root. Find the root before naming it."
+    },
+    {
       "id": "sec.m4-10.demo",
       "kind": "score",
       "titleEs": "Cuatro acordes que se confunden de a pares",

@@ -159,6 +159,14 @@
       "bodyEn": "Listen to the same C4 three times. In legato the note is held and connected to the next one; in staccato it sounds short and separated; in accent the attack is stronger and the rest of the note stays even. Then play the three versions yourself and compare: first exaggerate the difference, and when you feel it, reduce the gesture until it sounds musical. Work on articulation slowly, with a relaxed hand."
     },
     {
+      "id": "sec.m1-10.curiosity",
+      "kind": "callout",
+      "titleEs": "Dos puntos, dos significados",
+      "titleEn": "Two dots, two meanings",
+      "bodyEs": "Error común: confundir el punto de staccato con el puntillo. Arriba o abajo acorta el sonido; a la derecha alarga la figura la mitad. Mismo punto, signo distinto.",
+      "bodyEn": "Common mistake: confusing the staccato dot with the augmentation dot. Above or below shortens the sound; to the right lengthens the note by half. Same dot, different sign."
+    },
+    {
       "id": "sec.m1-10.combined",
       "kind": "callout",
       "titleEs": "Dinámica y articulación trabajan juntas",

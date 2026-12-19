@@ -39,6 +39,14 @@
       "bodyEn": "From each of the twelve major keys we take the relative minor: A minor, E minor, B minor, F sharp minor, C sharp minor, G sharp minor, D sharp minor, B flat minor, F minor, C minor, G minor and D minor. Each one lowers the third and the sixth compared with its major, which is why the pattern and degrees change even though the key signature is the same."
     },
     {
+      "id": "sec.m2-04.curiosity",
+      "kind": "callout",
+      "titleEs": "La menor natural no tiene sensible",
+      "titleEn": "Natural minor has no leading tone",
+      "bodyEs": "Error común: esperar la sensible en la menor natural. No la tiene: La-Si-Do-Re-Mi-Fa-Sol. La armónica agrega Sol♯ para crear la dominante.",
+      "bodyEn": "Common mistake: expecting a leading tone in natural minor. It has none: A-B-C-D-E-F-G. The harmonic minor adds G♯ to create the dominant."
+    },
+    {
       "id": "sec.m2-04.score",
       "kind": "score",
       "titleEs": "Escala menor de Do",

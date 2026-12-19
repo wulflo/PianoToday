@@ -47,6 +47,14 @@
       "bodyEn": "Hand independence does not mean each hand does whatever it wants: it means each hand can keep its own rhythm and articulation without dragging the other along. In the score every note belongs to one hand, and knowing which hand attacks on each beat is the first step to reading and playing two-hand music. At first it helps to exaggerate the difference: one hand holds a long note while the other walks, or one plays legato while the other plays staccato. Coordination comes from short, slow repetitions, not from force."
     },
     {
+      "id": "sec.m7-01.curiosity",
+      "kind": "callout",
+      "titleEs": "Ninguna mano cuelga de la otra",
+      "titleEn": "Neither hand hangs from the other",
+      "bodyEs": "«Independiente» viene de in- + depender («colgar de»): ninguna mano cuelga de la otra. Practicá sostener con una mientras la otra alterna, y después cambiá los roles.",
+      "bodyEn": "“Independent” comes from in- + depend (“to hang from”): neither hand hangs from the other. Practise holding with one while the other alternates, then swap roles."
+    },
+    {
       "id": "sec.m7-01.estudio",
       "kind": "text",
       "titleEs": "Cómo estudiar sin tensión",

@@ -56,6 +56,14 @@
       "bodyEn": "Salsa is organised around the clave: a two-bar pattern, 3-2 or 2-3, that splits the attacks into three and two. The piano plays the montuno, a chord cell that repeats and answers the clave. The left hand anticipates the root and the right hand accents the montuno attacks on 0, 0.5, 1.5, 2, 3 and 3.5; the bass and percussion hold the pulse. Practise the clave with claps before playing and sing the strong attacks."
     },
     {
+      "id": "sec.m8-04.curiosity",
+      "kind": "callout",
+      "titleEs": "Bossa no es «voz nueva»",
+      "titleEn": "Bossa does not mean “new voice”",
+      "bodyEs": "«Bossa nova» = «tendencia nueva»: bossa es slang carioca para estilo o maña, no «voz». Y «salsa» es etiqueta comercial, no un ritmo único.",
+      "bodyEn": "“Bossa nova” = “new tendency”: bossa is Rio slang for style or knack, not “voice”. And “salsa” is a commercial label, not a single rhythm."
+    },
+    {
       "id": "sec.m8-04.patron",
       "kind": "text",
       "titleEs": "El patrón en el piano",

@@ -71,6 +71,14 @@
       "bodyEn": "The progression does not depend on the key: the degrees stay and the notes change. In C, I-V-vi-IV is C-G-Am-F; in G, G-D-Em-C; in D, D-A-Bm-G; in A, A-E-F♯m-D; in E, E-B-C♯m-A; in B, B-F♯-G♯m-E. With flats: in F, F-C-Dm-B♭; in B♭, B♭-F-Gm-E♭; in E♭, E♭-B♭-Cm-A♭; in A♭, A♭-E♭-Fm-D♭; in D♭, D♭-A♭-B♭m-G♭; in F♯, F♯-C♯-D♯m-B. ii-V-I transposes the same way: in C it is Dm-G-C and in G it is Am-D-G."
     },
     {
+      "id": "sec.m5-05.curiosity",
+      "kind": "callout",
+      "titleEs": "Escuchá: los cuatro acordes",
+      "titleEn": "Listen: the four chords",
+      "bodyEs": "Escuchá «Let It Be»: su verso es Do-Sol-La menor-Fa, o sea I-V-vi-IV. Es la progresión más usada del pop; con la misma vuelta se acompañan cientos de canciones.",
+      "bodyEn": "Listen to “Let It Be”: its verse is C-G-Am-F, that is, I-V-vi-IV. It is the most used progression in pop; hundreds of songs ride the same loop."
+    },
+    {
       "id": "sec.m5-05.demo-pop",
       "kind": "score",
       "titleEs": "Demo: I-V-vi-IV en Do mayor",

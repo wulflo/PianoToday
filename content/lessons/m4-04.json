@@ -57,6 +57,14 @@
       "bodyEn": "The major seventh sounds stable and bright, and is used as colour for the tonic or subdominant. The dominant seventh is the most tense seventh: its tritone between the third and the seventh asks to resolve, usually by lowering the seventh and raising the third towards the tonic. The minor seventh is the usual colour of the minor tonic and of subdominant areas. The half-diminished seventh appears mostly on the second degree of minor and prepares the dominant. The diminished seventh is symmetrical, unstable and ambiguous, and usually works as a chromatic step or as a dominant without a root. The symbol does not show the inversion: for that, the bass is added with a slash, as in C7/E."
     },
     {
+      "id": "sec.m4-04.curiosity",
+      "kind": "callout",
+      "titleEs": "«7» no es «maj7»",
+      "titleEn": "“7” is not “maj7”",
+      "bodyEs": "Error común: leer «7» como séptima mayor. Do7 es dominante (Do-Mi-Sol-Si♭); Domaj7 es mayor (Do-Mi-Sol-Si). El 7 solo implica la séptima menor.",
+      "bodyEn": "Common mistake: reading “7” as a major seventh. C7 is dominant (C-E-G-B♭); Cmaj7 is major (C-E-G-B). A plain 7 implies the minor seventh."
+    },
+    {
       "id": "sec.m4-04.demo",
       "kind": "score",
       "titleEs": "Escuchá las cinco séptimas sobre Do",

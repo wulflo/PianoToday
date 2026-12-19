@@ -71,6 +71,14 @@
       "bodyEn": "A major second between two consecutive notes sounds like a step; the same interval between two simultaneous voices can sound rough. A perfect fifth is stable inside a chord, yet two parallel fifths between outer voices draw attention in classical counterpoint. And a major tenth is not simply «a bigger third»: it sounds wide and open because of the octave it contains. When identifying intervals in fragments, first ask which notes form the interval, then how they are placed, and finally what function they serve in the phrase or chord."
     },
     {
+      "id": "sec.m3-04.curiosity",
+      "kind": "callout",
+      "titleEs": "La música se midió con cuerdas",
+      "titleEn": "Music was measured with strings",
+      "bodyEs": "Los pitagóricos midieron intervalos con cuerdas: 2:1 octava, 3:2 quinta, 4:3 cuarta. Cuanto más simple la razón, más consonante sonaba el intervalo.",
+      "bodyEn": "The Pythagoreans measured intervals with strings: 2:1 octave, 3:2 fifth, 4:3 fourth. The simpler the ratio, the more consonant the interval sounded."
+    },
+    {
       "id": "sec.m3-04.demo-melodia",
       "kind": "score",
       "titleEs": "Una frase con saltos",

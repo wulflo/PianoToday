@@ -50,6 +50,14 @@
       "bodyEn": "Plan five lines on paper or in a note before you play. 1) Measurable goal: for example, \"five fingers at 60 BPM, three repetitions with no mistakes\". 2) Total time: 15, 30 or 45 minutes. 3) Main block: which passage or exercise you will work on. 4) Expected mistake: which failure you want to observe (a finger that lifts, a tempo that speeds up, a note that gets stuck). 5) Log: at the end, write down the tempo reached, the most frequent mistake and how your body felt. Keep the plan so you can compare it in the next session."
     },
     {
+      "id": "sec.m0-04.spacing",
+      "kind": "callout",
+      "titleEs": "Error común: una sola sesión larga",
+      "titleEn": "Common mistake: one long session",
+      "bodyEs": "Error común: dejar todo para una sesión larga. Repartir la misma práctica en varios días retiene más: el meta-análisis de Cepeda (2006) reunió 317 experimentos y encontró beneficio constante del estudio espaciado.",
+      "bodyEn": "Common mistake: cramming everything into one long session. Spreading the same practice across days retains more: Cepeda's 2006 meta-analysis gathered 317 experiments and found a consistent benefit of distributed practice."
+    },
+    {
       "id": "sec.m0-04.checklists",
       "kind": "callout",
       "titleEs": "Checklist de 15, 30 y 45 minutos",

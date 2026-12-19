@@ -61,6 +61,14 @@
       "bodyEn": "Each of the twelve notes as a tonic gives a major scale with the same pattern. The sharp keys are C, G, D, A, E, B and F sharp; the flat keys are F, B flat, E flat, A flat, D flat, G flat and C flat. The pattern is identical in all of them, only the starting accidental changes, and the scale is written from the tonic up until the last note returns to the tonic."
     },
     {
+      "id": "sec.m2-01.curiosity",
+      "kind": "callout",
+      "titleEs": "La armadura no es la tonalidad",
+      "titleEn": "The signature is not the key",
+      "bodyEs": "Error común: leer la armadura como si fuera la tonalidad. Do mayor y La menor comparten la misma armadura: el contexto y la tónica deciden cuál es.",
+      "bodyEn": "Common mistake: reading the key signature as if it were the key. C major and A minor share the same signature: context and tonic decide which one it is."
+    },
+    {
       "id": "sec.m2-01.score",
       "kind": "score",
       "titleEs": "Escala de Sol mayor",

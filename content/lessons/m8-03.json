@@ -56,6 +56,14 @@
       "bodyEn": "The ii–V–I cadence is the engine of jazz harmony. In C: Dm7–G7–Cmaj7, that is ii–V–I. The second degree is a minor seventh, the fifth a dominant seventh and the first a major seventh. The guide tones are the third and the seventh: in Dm7, F and C; in G7, B and F; in Cmaj7, E and B. Notice how F stays and C falls to B; then B stays and E appears. That smooth voice leading is what makes the ii–V–I sound. To complete the turn add VI7, A7 in C, as the dominant of the second degree, and start again. Practise the cadence in C, F, B♭ and E♭ while counting the degrees."
     },
     {
+      "id": "sec.m8-03.curiosity",
+      "kind": "callout",
+      "titleEs": "Swing no son tresillos exactos",
+      "titleEn": "Swing is not exact triplets",
+      "bodyEs": "Error común: escribir swing como tresillos exactos. Las corcheas se desigualan (~2:1), pero la proporción varía y las semicorcheas suelen ser iguales. Es un feel, no una fórmula fija.",
+      "bodyEn": "Common mistake: writing swing as exact triplets. Eighth notes are unequal (~2:1), but the ratio varies and sixteenths are usually even. It is a feel, not a fixed formula."
+    },
+    {
       "id": "sec.m8-03.voicings",
       "kind": "text",
       "titleEs": "Voicings de tres y cuatro notas",

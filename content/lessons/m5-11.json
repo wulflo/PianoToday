@@ -48,6 +48,14 @@
       "bodyEn": "All three variants share ♭VI and ♯IV and differ in the notes they add. The Italian adds the tonic and has three notes: in A minor, F-A-D♯. The French adds the second degree and has four: F-A-B-D♯. The German adds the lowered third degree and also has four: F-A-C-D♯. In C minor they would be A♭-C-F♯, A♭-C-D-F♯ and A♭-C-E♭-F♯. The German sounds like a dominant seventh chord spelled another way, but its function and resolution are those of a subdominant."
     },
     {
+      "id": "sec.m5-11.curiosity",
+      "kind": "callout",
+      "titleEs": "No es una 6ª cualquiera",
+      "titleEn": "It is not just any sixth",
+      "bodyEs": "Error común: leer la 6ª aumentada como una 6ª normal. En Do, La♭-Fa♯ se abre hacia Sol; la alemana suena igual que un 7 dominante enarmónico. Mirá la resolución.",
+      "bodyEn": "Common mistake: reading the augmented sixth as a normal sixth. In C, A♭-F♯ opens out to G; the German one sounds like an enharmonic dominant 7th. Watch the resolution."
+    },
+    {
       "id": "sec.m5-11.demo",
       "kind": "score",
       "titleEs": "Demo: las tres variantes y su resolución en La menor",

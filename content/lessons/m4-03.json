@@ -57,6 +57,14 @@
       "bodyEn": "A voicing is the concrete way of spreading a chord's notes. In a close voicing the three notes sit together, within the space of an octave: C4-E4-G4, E4-G4-C5 or G4-C5-E5. In an open voicing they are spread apart, for example C4-G4-E5, with the fifth in the middle and the third an octave above. The bass can be the same in both cases; what changes is the distance between the voices. Close voicings sound compact and make smooth movement between chords easier; open voicings sound wider and more airy. When choosing one, look at the bass first and then find the position that lets you move with the smallest leap."
     },
     {
+      "id": "sec.m4-03.curiosity",
+      "kind": "callout",
+      "titleEs": "El bajo manda",
+      "titleEn": "The bass decides",
+      "bodyEs": "Truco: el bajo dice la inversión. 3ª en el bajo → 1ª inversión (6); 5ª en el bajo → 2ª inversión (6/4); tónica en el bajo → estado fundamental.",
+      "bodyEn": "Trick: the bass tells the inversion. 3rd in the bass → 1st inversion (6); 5th in the bass → 2nd inversion (6/4); root in the bass → root position."
+    },
+    {
       "id": "sec.m4-03.demo",
       "kind": "score",
       "titleEs": "Do mayor en fundamental, primera, segunda y abierto",

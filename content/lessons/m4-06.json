@@ -57,6 +57,14 @@
       "bodyEn": "The bass comes first and the chord sits above it, without crowding the low register. To write C/D from the bass: D, C, E and G. For C/B: B, C, E and G, or B, E, G and C if the voicing is spread. The chord notes do not change names: C/D still has C, E and G above, and the bass D does not become the root. In slash notation the bass can be a chord tone, a tension or a pedal; in every case the note after the slash is in charge. When playing, keep the bass in the left hand or the low register and the chord in the right hand, and listen to whether the bass makes a stable inversion or a more tense hybrid."
     },
     {
+      "id": "sec.m4-06.curiosity",
+      "kind": "callout",
+      "titleEs": "La barra manda en el bajo",
+      "titleEn": "The slash rules the bass",
+      "bodyEs": "Truco: la letra después de la barra es el bajo. Do/Mi = Do mayor con Mi abajo; Do/Sol = Do con Sol. El acorde no cambia: cambia qué nota suena abajo.",
+      "bodyEn": "Trick: the letter after the slash is the bass. C/E = C major with E at the bottom; C/G = C with G. The chord does not change: what sounds at the bottom does."
+    },
+    {
       "id": "sec.m4-06.demo",
       "kind": "score",
       "titleEs": "Cuatro slash chords sobre Do",

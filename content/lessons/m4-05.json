@@ -57,6 +57,14 @@
       "bodyEn": "The ninth adds colour without clashing with the third. The perfect eleventh clashes with the major third of a dominant chord: in C11, E and F sit a semitone apart, so the 11 is an avoid note. That is why a dominant 11 is often played as sus4 or the eleventh is simply omitted. The thirteenth does not clash with the third and is the most stable extension over a dominant. In practice voicings do not play all seven notes: the fifth is omitted first, the third is omitted in a dominant 11 and the eleventh is omitted in a 13. The root can stay in the bass while the right hand plays only the third, the seventh and the extension. The tension does not change the symbol: C13 is still C13 even when only four notes are played."
     },
     {
+      "id": "sec.m4-05.curiosity",
+      "kind": "callout",
+      "titleEs": "Por qué la 11ª suele ser ♯11",
+      "titleEn": "Why the 11th is often ♯11",
+      "bodyEs": "La 11ª natural choca con la 3ª mayor (Fa contra Mi: 9ª menor). Por eso en jazz se omite la 3ª o se sube a ♯11. Escuchá la diferencia: tensión sin choque.",
+      "bodyEn": "The natural 11th clashes with the major 3rd (F against E: minor 9th). That is why jazz omits the 3rd or raises it to ♯11. Listen to the difference: tension without the clash."
+    },
+    {
       "id": "sec.m4-05.demo",
       "kind": "score",
       "titleEs": "Cuatro voicings extendidos sobre Do",

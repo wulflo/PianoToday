@@ -48,6 +48,14 @@
       "bodyEn": "To write it, lower the second degree by a semitone and build a major triad on that note. In C major, D becomes D♭ and the chord is D♭-F-A♭. In A minor the second degree is already B♭, so the Neapolitan is B♭-D-F. It is almost always used in first inversion (♭II6): the bass becomes the fourth degree, one step away from the dominant. In C major, F-A♭-D♭ resolves to G-B-D; the bass rises F-G, A♭ falls to G and D♭ rises to D. That smooth voice leading avoids the tritone leap that root-position D♭ against the dominant G would produce."
     },
     {
+      "id": "sec.m5-10.curiosity",
+      "kind": "callout",
+      "titleEs": "Por qué «napolitana»",
+      "titleEn": "Why “Neapolitan”",
+      "bodyEs": "El nombre viene de la escuela napolitana de ópera del siglo XVIII (Scarlatti, Pergolesi); «sexta» porque suele ir en 1ª inversión, con la 6ª sobre el bajo. El acorde ya se usaba antes.",
+      "bodyEn": "The name comes from the 18th-century Neapolitan opera school (Scarlatti, Pergolesi); “sixth” because it usually appears in 1st inversion, with a 6th above the bass. The chord was used earlier too."
+    },
+    {
       "id": "sec.m5-10.demo",
       "kind": "score",
       "titleEs": "Demo: ♭II6–V–I en Do mayor",

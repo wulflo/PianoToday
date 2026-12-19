@@ -48,6 +48,14 @@
       "bodyEn": "An arpeggio plays the notes of a chord one after another, usually from low to high and then back. A broken chord also separates the notes, but alternates them in a pattern, for example C-E-G-E, to accompany or fill a measure. The difference is direction: the arpeggio travels through the whole chord; the broken chord goes back and forth between its notes. In both cases the ear hears a chord even though the keys do not sound together, and the hand needs a fingering that lets you repeat the pattern without tension."
     },
     {
+      "id": "sec.m7-02.curiosity",
+      "kind": "callout",
+      "titleEs": "Arpegio no es escala",
+      "titleEn": "Arpeggio is not a scale",
+      "bodyEs": "Error común: tocar el arpegio como una escala rápida. El arpegio sigue las notas del acorde en orden; el quebrado puede saltarlas. Primero nombrá el acorde, después tocá.",
+      "bodyEn": "Common mistake: playing an arpeggio like a fast scale. An arpeggio follows the chord tones in order; a broken chord may skip them. Name the chord first, then play."
+    },
+    {
       "id": "sec.m7-02.digitacion",
       "kind": "text",
       "titleEs": "Digitación en las doce tonalidades",

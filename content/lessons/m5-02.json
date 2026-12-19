@@ -71,6 +71,14 @@
       "bodyEn": "The notation is read in both directions. From numeral to chord: if you are told IV in C major, count the fourth degree (F) and stack the scale's third and fifth (A and C), so the chord is F. From chord to numeral: if you are told F in C major, find which degree F is (the fourth) and check its quality (major), so the numeral is IV. To avoid mixing uppercase and lowercase, count semitones: from F to A there are four, a major third; from F to B there are three, a minor third."
     },
     {
+      "id": "sec.m5-02.curiosity",
+      "kind": "callout",
+      "titleEs": "Cómo leer las cifras",
+      "titleEn": "How to read the numerals",
+      "bodyEs": "Truco: MAYÚSCULA = mayor, minúscula = menor, ° = disminuido, + = aumentado, 7 = séptima. Así ii-V-I son menor, mayor, mayor.",
+      "bodyEn": "Trick: UPPERCASE = major, lowercase = minor, ° = diminished, + = augmented, 7 = seventh. So ii-V-I is minor, major, major."
+    },
+    {
       "id": "sec.m5-02.demo",
       "kind": "score",
       "titleEs": "Progresión I-IV-V-I en Do mayor",

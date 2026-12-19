@@ -57,6 +57,14 @@
       "bodyEn": "The size runs from second to octave: second, third, fourth, fifth, sixth, seventh, octave, ninth, eleventh and thirteenth. The quality names the perfect, major, minor, augmented or diminished shape that fits that size. Seconds, thirds, sixths and sevenths can be major or minor; fourths, fifths, octaves and unisons are perfect. When the distance goes past the octave the interval is compound and is reduced by counting the octave down. The quality is decided by counting semitones, and the size by counting letters, always kept separate."
     },
     {
+      "id": "sec.m4-08.curiosity",
+      "kind": "callout",
+      "titleEs": "Se cuenta el punto de partida",
+      "titleEn": "Count the starting note",
+      "bodyEs": "Para medir, contá el punto de partida: Do a Mi son 3 nombres (Do, Re, Mi), no 2. Recién después contá semitonos para la calidad: 4 = 3ª mayor; 3 = 3ª menor.",
+      "bodyEn": "To measure, count the starting note: C to E is 3 names (C, D, E), not 2. Only then count semitones for quality: 4 = major 3rd; 3 = minor 3rd."
+    },
+    {
       "id": "sec.m4-08.demo",
       "kind": "score",
       "titleEs": "Cuatro intervalos desde Do",

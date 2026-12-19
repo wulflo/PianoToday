@@ -57,6 +57,14 @@
       "bodyEn": "The diminished triad is unstable and contains a tritone between root and fifth; in major it appears on the seventh degree (vii°) and in minor on the second (ii°), almost always on the way to the tonic. The augmented triad is symmetrical: split into three major thirds, it sounds ambiguous and has no clear tonic, so it is used as passing colour. The suspended 4 is the most common: the fourth clashes with the root and resolves down to the third, so C-F-G resolves to C-E-G; the suspended 2 resolves by raising the second to the third. In both cases the suspended note moves and the triad becomes major or minor."
     },
     {
+      "id": "sec.m4-02.curiosity",
+      "kind": "callout",
+      "titleEs": "Acordes simétricos",
+      "titleEn": "Symmetrical chords",
+      "bodyEs": "La tríada aumentada es simétrica: dos 3ª mayores (4-4-4 semitonos) que dividen la octava en tres. La disminuida usa dos 3ª menores. Por eso invertirlas no cambia su sonido.",
+      "bodyEn": "The augmented triad is symmetrical: two major 3rds (4-4-4 semitones) that divide the octave into three. The diminished uses two minor 3rds. That is why inverting them does not change their sound."
+    },
+    {
       "id": "sec.m4-02.demo",
       "kind": "score",
       "titleEs": "Escuchá las cuatro calidades sobre Do",

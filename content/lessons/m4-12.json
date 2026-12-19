@@ -66,6 +66,14 @@
       "bodyEn": "The symbol of an extended slash chord has three parts: root, quality with extension and bass after the slash. In Latin notation, Domaj9/Mi; in American notation, Cmaj9/E. The slash goes after the quality, never in the middle: Do/Mi maj9 is wrong. To read it, first build the chord from the root and then rotate the order until the bass is at the bottom. To write it, identify the root from the lowest note of the complete chord, the quality from the third, the seventh and the tension, and the bass from the note sounding at the bottom. A thirteenth does not list its seven notes in the symbol: the symbol summarizes the full stack and the performer decides the omissions. In these exercises we omit nothing, so you can check the complete construction."
     },
     {
+      "id": "sec.m4-12.curiosity",
+      "kind": "callout",
+      "titleEs": "Bajo primero, acorde después",
+      "titleEn": "Bass first, chord after",
+      "bodyEs": "Truco: nombra de abajo hacia arriba. Do9/Mi: primero Mi (bajo), luego las notas de Do9. Si el bajo ya está en el acorde, no lo dupliques: cambia el voicing.",
+      "bodyEn": "Trick: name it from the bottom up. C9/E: first E (bass), then the notes of C9. If the bass is already in the chord, do not double it: change the voicing."
+    },
+    {
       "id": "sec.m4-12.demo",
       "kind": "score",
       "titleEs": "Cuatro extensiones con bajo",

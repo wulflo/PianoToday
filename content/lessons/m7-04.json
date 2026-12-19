@@ -45,6 +45,14 @@
       "bodyEn": "In a block accompaniment the full chord sounds on every attack: the notes that make up the harmony are played together, as a block. The left hand usually takes this role, though the right hand can also do it while the left holds the bass. The rhythmic figure sets the character: whole notes for one chord per measure and a broad sound, half notes for two attacks and more motion, quarter notes for four and a more active pulse. The block does not change the chord notes; it changes how many times and on which beats they repeat."
     },
     {
+      "id": "sec.m7-04.curiosity",
+      "kind": "callout",
+      "titleEs": "Acompañar es compartir el pan",
+      "titleEn": "To accompany is to share bread",
+      "bodyEs": "«Acompañar» viene de «compañía»: com («con») + panis («pan»), compartir el pan. El acompañamiento comparte el tiempo con la melodía sin robarle el foco.",
+      "bodyEn": "“Accompany” comes from “company”: com (“with”) + panis (“bread”), sharing bread. Accompaniment shares time with the melody without stealing the spotlight."
+    },
+    {
       "id": "sec.m7-04.patrones",
       "kind": "text",
       "titleEs": "Patrones y conducción de la mano",

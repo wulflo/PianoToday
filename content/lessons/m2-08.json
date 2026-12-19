@@ -46,6 +46,14 @@
       "bodyEn": "Ionian keeps the major pattern W-W-H-W-W-W-H. Dorian lowers the third and the sixth by a semitone. Phrygian lowers the second and the third. Lydian lowers the fourth. Mixolydian keeps the fourth and lowers the seventh. Aeolian is the natural minor. Locrian lowers the second, the third, and the fifth. Each mode changes the color of the scale without changing the tonic."
     },
     {
+      "id": "sec.m2-08.curiosity",
+      "kind": "callout",
+      "titleEs": "Mismos nombres, otros modos",
+      "titleEn": "Same names, other modes",
+      "bodyEs": "Ojo: los modos medievales no son los griegos aunque compartan nombre. Boecio aplicó nombres griegos a la teoría de la iglesia, y el Dorio medieval era otro conjunto de notas.",
+      "bodyEn": "Careful: medieval modes are not the Greek ones even if they share names. Boethius applied Greek names to church theory, and medieval Dorian was a different set of notes."
+    },
+    {
       "id": "sec.m2-08.relatives",
       "kind": "text",
       "titleEs": "Relativas de los modos",

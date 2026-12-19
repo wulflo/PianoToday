@@ -123,6 +123,14 @@
       "bodyEn": "Enharmony happens when two different names represent the same pitch. C♯ and D♭ are enharmonic: they sound the same and use the same black key, but they are written differently. The same goes for D♯/E♭, F♯/G♭, G♯/A♭, and A♯/B♭. The choice depends on the key and on the direction of the phrase: in an ascending scale a sharp is preferable; in a descending one, a flat. They are not different notes: they are two ways of writing the same pitch."
     },
     {
+      "id": "sec.m1-03.curiosity",
+      "kind": "callout",
+      "titleEs": "De la b a los accidentes",
+      "titleEn": "From b to accidentals",
+      "bodyEs": "El bemol ♭ viene de una b redonda («b blanda»); el natural ♮ y el sostenido ♯, de una b cuadrada («b dura»). Al principio solo la nota Si podía alterarse.",
+      "bodyEn": "The flat ♭ comes from a round b (“soft b”); the natural ♮ and sharp ♯, from a square b (“hard b”). At first only the note B could be altered."
+    },
+    {
       "id": "sec.m1-03.summary",
       "kind": "callout",
       "titleEs": "Resumen para practicar",

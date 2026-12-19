@@ -360,6 +360,14 @@
       }
     },
     {
+      "id": "sec.m1-06.curiosity",
+      "kind": "callout",
+      "titleEs": "Uno y medio: 3:2",
+      "titleEn": "One and a half: 3:2",
+      "bodyEs": "«Sesquiáltera» viene del latín sesqui («uno y medio») + alter: la proporción 3:2. Es la misma relación entre tres corcheas de 6/8 y dos negras de 3/4.",
+      "bodyEn": "“Sesquialtera” comes from Latin sesqui (“one and a half”) + alter: the 3:2 proportion. It is the same relation between three eighths of 6/8 and two quarters of 3/4."
+    },
+    {
       "id": "sec.m1-06.simple-vs-compound",
       "kind": "callout",
       "titleEs": "Simple no es lo mismo que compuesto",

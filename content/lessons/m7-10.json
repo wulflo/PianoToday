@@ -66,6 +66,14 @@
       "bodyEn": "The chord wheel is a four-step progression that repeats and serves to accompany, improvise and transpose: I–vi–ii–V. In C major: C–Am–Dm–G (or G7). The wheel returns to I and can spin indefinitely; that is why it is used in pop, jazz and children’s songs. The twelve major wheels are: C–Am–Dm–G; G–Em–Am–D; D–Bm–Em–A; A–F♯m–Bm–E; E–C♯m–F♯m–B; B–G♯m–C♯m–F♯; F♯–D♯m–G♯m–C♯; F–Dm–Gm–C; B♭–Gm–Cm–F; E♭–Cm–Fm–B♭; A♭–Fm–B♭m–E♭; D♭–B♭m–E♭m–A♭. The left hand plays the root and the chord; the right hand improvises with the chord tones and the scale. If a wheel gets stuck, slow down and repeat only the first two chords."
     },
     {
+      "id": "sec.m7-10.curiosity",
+      "kind": "callout",
+      "titleEs": "Inventar sin guion",
+      "titleEn": "Making it up without a script",
+      "bodyEs": "«Improvisar» viene de improvisus («no previsto»): crear algo no escrito de antemano. «Transponer» es trans + ponere («poner a través»): mover la misma música a otra altura.",
+      "bodyEn": "“Improvise” comes from improvisus (“unforeseen”): making something not written beforehand. “Transpose” is trans + ponere (“put across”): moving the same music to another pitch."
+    },
+    {
       "id": "sec.m7-10.improvisar",
       "kind": "text",
       "titleEs": "Improvisar con tres notas y un ritmo",

@@ -31,6 +31,14 @@
       "bodyEn": "The melodic minor scale comes from natural minor but changes the upper degrees to smooth the augmented second of harmonic minor. In its ascending form the sixth and seventh degrees are raised; in its descending form it returns to natural minor. That way the scale rises with direction toward the tonic and falls with the color of natural minor."
     },
     {
+      "id": "sec.m2-06.curiosity",
+      "kind": "callout",
+      "titleEs": "Sube distinto que baja",
+      "titleEn": "Up and down differ",
+      "bodyEs": "Error común: tocar la menor melódica igual al subir y al bajar. Asciende con 6º y 7º elevados (Fa♯, Sol♯) y desciende como la natural (Fa, Sol).",
+      "bodyEn": "Common mistake: playing melodic minor the same going up and down. It ascends with raised 6th and 7th (F♯, G♯) and descends like the natural minor (F, G)."
+    },
+    {
       "id": "sec.m2-06.twelve",
       "kind": "text",
       "titleEs": "Las doce tonalidades melódicas",

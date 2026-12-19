@@ -55,6 +55,14 @@
       "bodyEn": "When two voices move from one interval to the next they can do four things. In parallel motion they move in the same direction and keep the same interval: C-E followed by D-F. In similar motion they move in the same direction, but the interval changes: C-E followed by D-G. In contrary motion one voice rises and the other falls: C-G followed by D-E. In oblique motion one voice moves and the other repeats the same note. Recognising these four relationships is the first step in analysing and writing counterpoint."
     },
     {
+      "id": "sec.m6-05.curiosity",
+      "kind": "callout",
+      "titleEs": "Nota contra nota",
+      "titleEn": "Note against note",
+      "bodyEs": "Contrapunto es punctum contra punctum: nota contra nota. Error común: creer que las quintas paralelas son «malas» siempre; en el estilo estricto sí, en rock y jazz se usan a propósito.",
+      "bodyEn": "Counterpoint is punctum contra punctum: note against note. Common mistake: thinking parallel fifths are always “wrong”; in strict style they are, in rock and jazz they are used on purpose."
+    },
+    {
       "id": "sec.m6-05.demo-contrapunto",
       "kind": "score",
       "titleEs": "Demo: contrapunto a dos voces",

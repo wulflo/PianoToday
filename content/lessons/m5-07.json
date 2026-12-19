@@ -79,6 +79,14 @@
       "bodyEn": "The same procedure works for any degree: V/vi in C major is E7 and resolves to Am; V/IV is C7 and resolves to F. V/IV stands out because its root is the tonic, but its minor seventh turns it into the dominant of F. In minor, forms such as V/ii° or V/VI are used, with accidentals that raise the leading tone of the tonicised degree. To begin with, V/V and V/ii are the two cases that appear most often in practice."
     },
     {
+      "id": "sec.m5-07.curiosity",
+      "kind": "callout",
+      "titleEs": "V/V no es un V normal",
+      "titleEn": "V/V is not a plain V",
+      "bodyEs": "Error común: tocar V/V como si fuera un V normal. En Do, V/V es Re7 (mayor con ♭7), no Re menor; resuelve en Sol. La cifra indica la dominante de la dominante.",
+      "bodyEn": "Common mistake: playing V/V like a plain V. In C, V/V is D7 (major with ♭7), not D minor; it resolves to G. The figure means the dominant of the dominant."
+    },
+    {
       "id": "sec.m5-07.demo-vv",
       "kind": "score",
       "titleEs": "Demo: V/V que resuelve en V",

@@ -87,6 +87,14 @@
       "bodyEn": "Look at the second chord and then the first. If it ends on I and comes from V, it is authentic; if it comes from IV or iv, it is plagal. If it ends on V, it is a half cadence. If it ends on vi or VI coming from V, it is deceptive. In minor, check the leading tone: a major V with a leading tone indicates harmonic minor; a minor v without one sounds older or modal. Listen to the four demos in a row: the same C major changes meaning depending on the pair of chords."
     },
     {
+      "id": "sec.m5-04.curiosity",
+      "kind": "callout",
+      "titleEs": "No todo final es cadencia",
+      "titleEn": "Not every ending is a cadence",
+      "bodyEs": "Error común: llamar «cadencia» a cualquier final. La semicadencia termina en V (pausa); la auténtica V-I, la plagal IV-I y la rota V-vi cierran distinto. Escuchá el último acorde.",
+      "bodyEn": "Common mistake: calling any ending a cadence. The half cadence ends on V (a pause); authentic V-I, plagal IV-I and deceptive V-vi close differently. Listen to the last chord."
+    },
+    {
       "id": "sec.m5-04.demo-autentica",
       "kind": "score",
       "titleEs": "Demo: cadencia auténtica en Do mayor",

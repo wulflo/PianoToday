@@ -58,6 +58,14 @@
       "bodyEn": "Before playing: feet on the floor, shoulders down, jaw loose, wrist aligned. During: am I clenching my teeth? have my shoulders risen? has my wrist broken? is the finger that isn't playing stiff? am I short of breath? After: shake your hands, roll your shoulders and breathe slowly. If pain, tingling or stiffness that doesn't pass appears, stop. Pain is not an indicator of effort: it is a warning sign."
     },
     {
+      "id": "sec.m0-06.mnemonic",
+      "kind": "callout",
+      "titleEs": "Truco: H-M-M",
+      "titleEn": "Trick: S-W-J",
+      "bodyEs": "Truco (no es historia): H-M-M antes de tocar: Hombros abajo, Muñecas niveladas, Mandíbula suelta. Repetilo en cada pausa; si una letra falla, pará y ajustá antes de seguir.",
+      "bodyEn": "Trick (not history): S-W-J before playing: Shoulders down, Wrists level, Jaw loose. Repeat it at every pause; if one fails, stop and adjust before going on."
+    },
+    {
       "id": "sec.m0-06.limits",
       "kind": "callout",
       "titleEs": "Advertencia honesta",

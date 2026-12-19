@@ -49,6 +49,14 @@
       "bodyEn": "The classic route starts at C major and goes up or down by fifths: C, G, D, A, E, B, F sharp, C sharp, D flat, A flat, E flat, B flat and F flat, returning to the starting point. There are twelve positions because the octave repeats at the tonic. Each position adds or removes one accidental compared with the previous one, and that changes the whole harmony and scale of that key."
     },
     {
+      "id": "sec.m2-02.curiosity",
+      "kind": "callout",
+      "titleEs": "El círculo no cierra",
+      "titleEn": "The circle does not close",
+      "bodyEs": "Doce quintas perfectas no cierran en siete octavas: sobran ~23,46 cents (coma pitagórica). Por eso el círculo se dibuja como espiral y cada afinación reparte ese resto.",
+      "bodyEn": "Twelve perfect fifths do not close into seven octaves: about 23.46 cents are left over (Pythagorean comma). That is why the circle is drawn as a spiral and every tuning distributes the remainder."
+    },
+    {
       "id": "sec.m2-02.score",
       "kind": "score",
       "titleEs": "Escala de Do mayor",

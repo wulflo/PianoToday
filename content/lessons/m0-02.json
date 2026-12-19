@@ -42,6 +42,14 @@
       "bodyEn": "Spanish names the seven notes with solfège syllables. In the English system, those same notes are called C, D, E, F, G, A and B. The app can show either system: change the notation in Settings and watch the keyboard and the staff update. Solfège syllables and letters are two ways of naming the same thing."
     },
     {
+      "id": "sec.m0-02.curiosity",
+      "kind": "callout",
+      "titleEs": "De dónde vienen Do-Re-Mi",
+      "titleEn": "Where Do-Re-Mi comes from",
+      "bodyEs": "Ut, re, mi, fa, sol, la: Guido d'Arezzo (siglo XI) tomó la primera sílaba de cada verso del himno «Ut queant laxis». En el siglo XVII «ut» pasó a «do» porque se cantaba mejor, y «si» completó la escala.",
+      "bodyEn": "Ut, re, mi, fa, sol, la: Guido d'Arezzo (11th century) took the first syllable of each verse of the hymn “Ut queant laxis”. In the 17th century “ut” became “do” because it was easier to sing, and “si” completed the scale."
+    },
+    {
       "id": "sec.m0-02.octaves",
       "kind": "text",
       "titleEs": "El número de octava",

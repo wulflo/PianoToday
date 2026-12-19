@@ -63,6 +63,14 @@
       "bodyEn": "Inverting is not just counting semitones: the letters must be preserved. C4-E♭4 is a minor third; its inversion is E♭4-C5, a minor sixth, not D♯4-C5. C4-F♯4 is an augmented fourth; its inversion is F♯4-C5, a diminished fifth, not G♭4-C5. Each note keeps its letter and only the octave changes; that is why the inversion's letter count is the one that completes nine."
     },
     {
+      "id": "sec.m3-02.curiosity",
+      "kind": "callout",
+      "titleEs": "La regla del 9",
+      "titleEn": "The rule of nine",
+      "bodyEs": "Truco: al invertir, las cifras suman 9 (5ª↔4ª, 3ª↔6ª, 2ª↔7ª); justa sigue justa, mayor↔menor, aumentada↔disminuida. Escuchá Do-Sol y Sol-Do: misma pareja, otra distancia.",
+      "bodyEn": "Trick: when inverting, the numbers add up to 9 (5th↔4th, 3rd↔6th, 2nd↔7th); perfect stays perfect, major↔minor, augmented↔diminished. Listen to C-G and G-C: same pair, different distance."
+    },
+    {
       "id": "sec.m3-02.demo",
       "kind": "score",
       "titleEs": "Cuatro pares invertidos",

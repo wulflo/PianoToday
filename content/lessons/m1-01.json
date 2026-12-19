@@ -168,6 +168,14 @@
       "bodyEn": "Listen to each A/B pair and choose which parameter changed: pitch, duration, intensity, or timbre. In all four exercises, the rest of the parameters stay the same. Tip: first ask yourself whether the note went up or down (pitch); if it did not change, check whether it lasts longer or shorter (duration); then whether it sounds louder or softer (intensity); and finally, whether the instrument's color is different (timbre). Listen twice before answering."
     },
     {
+      "id": "sec.m1-01.curiosity",
+      "kind": "callout",
+      "titleEs": "Por qué un Do suena distinto",
+      "titleEn": "Why one C sounds different",
+      "bodyEs": "En 1863, Helmholtz explicó el timbre: dos notas con la misma altura suenan distintas porque cada instrumento mezcla de forma distinta los armónicos superiores.",
+      "bodyEn": "In 1863, Helmholtz explained timbre: two notes of the same pitch sound different because each instrument mixes the upper harmonics in its own way."
+    },
+    {
       "id": "sec.m1-01.summary",
       "kind": "callout",
       "titleEs": "Resumen de los cuatro parámetros",

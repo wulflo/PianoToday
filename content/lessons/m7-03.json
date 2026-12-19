@@ -53,6 +53,14 @@
       "bodyEn": "With direct pedal the press coincides with the chord attack: you press at the same time the hand plays. It is easy to coordinate and works for practice and simple accompaniments, but it demands releasing and pressing again at every harmony change. With syncopated pedal you release at the instant of the change and press again just after the attack, off the beat. That way the new chord is heard cleanly from its first note and the resonance is caught half a beat later. Syncopated pedal is harder because the hand and foot do not move together, but it produces smoother changes when chords follow one another."
     },
     {
+      "id": "sec.m7-03.curiosity",
+      "kind": "callout",
+      "titleEs": "Qué hace el pedal derecho",
+      "titleEn": "What the right pedal does",
+      "bodyEs": "El pedal derecho levanta todos los apagadores: las cuerdas siguen sonando aunque sueltes la tecla. John Broadwood lo llevó al pie y lo patentó en 1783; antes se usaba la rodilla.",
+      "bodyEn": "The right pedal lifts all the dampers: strings keep sounding after you release the key. John Broadwood moved it to the foot and patented it in 1783; before that, the knee was used."
+    },
+    {
       "id": "sec.m7-03.demo-directo",
       "kind": "score",
       "titleEs": "Demo: pedal directo en Do–Fa–Sol–Do",

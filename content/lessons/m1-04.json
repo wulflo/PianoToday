@@ -231,6 +231,14 @@
       "bodyEn": "Every note value has a rest that lasts exactly the same: whole rest, half rest, quarter rest, eighth rest, sixteenth rest, and thirty-second rest. The whole rest hangs below the fourth line; the half rest sits on the third line; the shorter ones are drawn with their own signs and flags. A rest is not played, but it is counted: if you stop counting, the next attack comes in late. In this app's measures, a rest takes the same place its note would and completes the measure just like a note."
     },
     {
+      "id": "sec.m1-04.curiosity",
+      "kind": "callout",
+      "titleEs": "La figura «corta» que se volvió larga",
+      "titleEn": "The “short” note that became long",
+      "bodyEs": "«Breve» significa «corta» en latín: era la figura corta de la música medieval. El tiempo se alargó tanto que hoy la redonda (semibreve) es la figura larga.",
+      "bodyEn": "“Breve” means “short” in Latin: it was the short note of medieval music. Time stretched so much that today the whole note (semibreve) is the long one."
+    },
+    {
       "id": "sec.m1-04.completion",
       "kind": "callout",
       "titleEs": "Cómo completar un compás",

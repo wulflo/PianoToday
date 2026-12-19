@@ -39,6 +39,14 @@
       "bodyEn": "The chromatic scale uses all twelve possible semitones between a tonic and its octave, so it touches every note in between. The whole-tone scale uses only six notes with equal spacing, an interval of six semitones. Both escape the major scale's W-W-H-W-W-W-H pattern and expand the melodic vocabulary."
     },
     {
+      "id": "sec.m2-11.curiosity",
+      "kind": "callout",
+      "titleEs": "Escuchá: tonos enteros",
+      "titleEn": "Listen: whole tones",
+      "bodyEs": "Escuchá «Voiles» (Preludios I, 1910) de Debussy: casi toda la pieza usa la escala de tonos enteros, sin semitonos ni sensible, y por eso parece flotar sin tonalidad.",
+      "bodyEn": "Listen to Debussy's “Voiles” (Preludes I, 1910): almost the whole piece uses the whole-tone scale, with no semitones or leading tone, which is why it seems to float without a key."
+    },
+    {
       "id": "sec.m2-11.score",
       "kind": "score",
       "titleEs": "Escala de tonos enteros en Do",

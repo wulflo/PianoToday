@@ -47,6 +47,14 @@
       "bodyEn": "A period is the smallest form that combines two phrases. The first, called the antecedent, states the idea and usually stays open: it ends on the dominant with a half cadence, like a question. The second, the consequent, answers it and closes the idea, usually on the tonic with an authentic cadence. When both phrases begin the same way, the period is parallel; when the second brings new material, it is contrasting. In both cases the ear feels that the first phrase needs the second to be complete."
     },
     {
+      "id": "sec.m6-02.curiosity",
+      "kind": "callout",
+      "titleEs": "Binaria no es «dos iguales»",
+      "titleEn": "Binary is not “two equal parts”",
+      "bodyEs": "Error común: creer que «binaria» = dos partes iguales y «ternaria» = tres distintas. Binaria es A-B (o A-A'); ternaria es A-B-A. Lo que cambia es si vuelve la A.",
+      "bodyEn": "Common mistake: thinking “binary” = two equal parts and “ternary” = three different ones. Binary is A-B (or A-A'); ternary is A-B-A. What matters is whether A returns."
+    },
+    {
       "id": "sec.m6-02.demo-periodo",
       "kind": "score",
       "titleEs": "Demo: período paralelo de ocho compases",
