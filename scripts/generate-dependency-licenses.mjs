@@ -40,7 +40,6 @@ const USES = {
   'fake-indexeddb': 'IndexedDB simulada en tests',
   jscpd: 'Auditoría de duplicación de código',
   jsdom: 'Entorno DOM de los tests unitarios',
-  'license-checker': 'Auditoría de licencias de producción',
   tsx: 'Ejecución de scripts TypeScript',
   typescript: 'Typecheck del proyecto',
   vite: 'Build y servidor de desarrollo',

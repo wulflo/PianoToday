@@ -1,6 +1,6 @@
 # Dependencias de terceros — Piano Today
 
-Generado desde `package-lock.json` (última modificación: 2026-11-22T06:07:17.138Z) para F7-020.
+Generado desde `package-lock.json` (última modificación: 2026-12-19T04:19:16.650Z) para F7-020.
 
 Para regenerar tras cambiar dependencias:
 
@@ -17,10 +17,10 @@ licencia incluido en el paquete original dentro de `node_modules/`.
 
 | Concepto | Cantidad |
 |---|---:|
-| Paquetes únicos (nombre y versión) | 599 |
+| Paquetes únicos (nombre y versión) | 552 |
 | Producción (directas y transitivas) | 42 |
-| Desarrollo (directas y transitivas) | 557 |
-| Identificadores de licencia distintos | 13 |
+| Desarrollo (directas y transitivas) | 510 |
+| Identificadores de licencia distintos | 10 |
 
 ## Dependencias declaradas directamente
 
@@ -40,7 +40,6 @@ licencia incluido en el paquete original dentro de `node_modules/`.
 | fake-indexeddb | 6.2.8 | Apache-2.0 | desarrollo (directa) | IndexedDB simulada en tests |
 | jscpd | 5.4.3 | MIT | desarrollo (directa) | Auditoría de duplicación de código |
 | jsdom | 31.0.0 | MIT | desarrollo (directa) | Entorno DOM de los tests unitarios |
-| license-checker | 25.0.1 | BSD-3-Clause | desarrollo (directa) | Auditoría de licencias de producción |
 | react | 19.3.1 | MIT | producción (directa) | Interfaz de usuario |
 | react-dom | 19.3.1 | MIT | producción (directa) | Renderizado de la interfaz |
 | tonal | 6.5.1 | MIT | producción (directa) | Teoría musical y notación |
@@ -49,7 +48,7 @@ licencia incluido en el paquete original dentro de `node_modules/`.
 | tsx | 4.23.15 | MIT | desarrollo (directa) | Ejecución de scripts TypeScript |
 | typescript | 7.0.2 | Apache-2.0 | desarrollo (directa) | Typecheck del proyecto |
 | vexflow | 5.0.0 | MIT | producción (directa) | Pentagrama y notación (carga diferida) |
-| vite | 8.3.6 | MIT | desarrollo (directa) | Build y servidor de desarrollo |
+| vite | 8.4.4 | MIT | desarrollo (directa) | Build y servidor de desarrollo |
 | vite-plugin-pwa | 2.0.0 | MIT | desarrollo (directa) | Service worker y manifiesto PWA |
 | vitest | 5.1.0 | MIT | desarrollo (directa) | Suite de tests unitarios |
 | zod | 4.6.7 | MIT | producción (directa) | Validación de contenido y datos |
@@ -179,7 +178,7 @@ licencia incluido en el paquete original dentro de `node_modules/`.
 | @esbuild/win32-ia32 | 0.28.2 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@esbuild/win32-ia32 |
 | @esbuild/win32-x64 | 0.28.2 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@esbuild/win32-x64 |
 | @exodus/bytes | 1.16.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@exodus/bytes |
-| @isaacs/nonrecursive-glob-match | 1.1.0 | BlueOak-1.0.0 | desarrollo (transitiva) | https://www.npmjs.com/package/@isaacs/nonrecursive-glob-match |
+| @isaacs/nonrecursive-glob-match | 1.1.9 | BlueOak-1.0.0 | desarrollo (transitiva) | https://www.npmjs.com/package/@isaacs/nonrecursive-glob-match |
 | @jridgewell/gen-mapping | 0.3.13 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@jridgewell/gen-mapping |
 | @jridgewell/remapping | 2.3.5 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@jridgewell/remapping |
 | @jridgewell/resolve-uri | 3.1.2 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@jridgewell/resolve-uri |
@@ -187,23 +186,24 @@ licencia incluido en el paquete original dentro de `node_modules/`.
 | @jridgewell/sourcemap-codec | 1.6.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@jridgewell/sourcemap-codec |
 | @jridgewell/trace-mapping | 0.3.31 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@jridgewell/trace-mapping |
 | @open-spaced-repetition/srs-kit | 1.0.0 | BSD-3-Clause | producción (transitiva) | https://www.npmjs.com/package/@open-spaced-repetition/srs-kit |
-| @oxc-project/types | 0.156.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@oxc-project/types |
+| @oxc-project/types | 0.163.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@oxc-project/types |
 | @playwright/test | 1.65.0 | Apache-2.0 | desarrollo (directa) | https://www.npmjs.com/package/@playwright/test |
-| @rolldown/binding-android-arm-eabi | 1.2.16 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@rolldown/binding-android-arm-eabi |
-| @rolldown/binding-android-arm64 | 1.2.16 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@rolldown/binding-android-arm64 |
-| @rolldown/binding-darwin-arm64 | 1.2.16 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@rolldown/binding-darwin-arm64 |
-| @rolldown/binding-darwin-x64 | 1.2.16 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@rolldown/binding-darwin-x64 |
-| @rolldown/binding-freebsd-x64 | 1.2.16 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@rolldown/binding-freebsd-x64 |
-| @rolldown/binding-linux-arm-gnueabihf | 1.2.16 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@rolldown/binding-linux-arm-gnueabihf |
-| @rolldown/binding-linux-arm64-gnu | 1.2.16 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@rolldown/binding-linux-arm64-gnu |
-| @rolldown/binding-linux-arm64-musl | 1.2.16 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@rolldown/binding-linux-arm64-musl |
-| @rolldown/binding-linux-ppc64-gnu | 1.2.16 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@rolldown/binding-linux-ppc64-gnu |
-| @rolldown/binding-linux-s390x-gnu | 1.2.16 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@rolldown/binding-linux-s390x-gnu |
-| @rolldown/binding-linux-x64-gnu | 1.2.16 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@rolldown/binding-linux-x64-gnu |
-| @rolldown/binding-linux-x64-musl | 1.2.16 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@rolldown/binding-linux-x64-musl |
-| @rolldown/binding-openharmony-arm64 | 1.2.16 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@rolldown/binding-openharmony-arm64 |
-| @rolldown/binding-win32-arm64-msvc | 1.2.16 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@rolldown/binding-win32-arm64-msvc |
-| @rolldown/binding-win32-x64-msvc | 1.2.16 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@rolldown/binding-win32-x64-msvc |
+| @rolldown/binding-android-arm-eabi | 1.5.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@rolldown/binding-android-arm-eabi |
+| @rolldown/binding-android-arm64 | 1.5.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@rolldown/binding-android-arm64 |
+| @rolldown/binding-darwin-arm64 | 1.5.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@rolldown/binding-darwin-arm64 |
+| @rolldown/binding-darwin-x64 | 1.5.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@rolldown/binding-darwin-x64 |
+| @rolldown/binding-freebsd-x64 | 1.5.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@rolldown/binding-freebsd-x64 |
+| @rolldown/binding-linux-arm-gnueabihf | 1.5.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@rolldown/binding-linux-arm-gnueabihf |
+| @rolldown/binding-linux-arm64-gnu | 1.5.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@rolldown/binding-linux-arm64-gnu |
+| @rolldown/binding-linux-arm64-musl | 1.5.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@rolldown/binding-linux-arm64-musl |
+| @rolldown/binding-linux-ppc64-gnu | 1.5.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@rolldown/binding-linux-ppc64-gnu |
+| @rolldown/binding-linux-s390x-gnu | 1.5.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@rolldown/binding-linux-s390x-gnu |
+| @rolldown/binding-linux-x64-gnu | 1.5.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@rolldown/binding-linux-x64-gnu |
+| @rolldown/binding-linux-x64-musl | 1.5.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@rolldown/binding-linux-x64-musl |
+| @rolldown/binding-openharmony-arm64 | 1.5.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@rolldown/binding-openharmony-arm64 |
+| @rolldown/binding-wasm32-wasi | 1.5.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@rolldown/binding-wasm32-wasi |
+| @rolldown/binding-win32-arm64-msvc | 1.5.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@rolldown/binding-win32-arm64-msvc |
+| @rolldown/binding-win32-x64-msvc | 1.5.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@rolldown/binding-win32-x64-msvc |
 | @rolldown/pluginutils | 1.0.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@rolldown/pluginutils |
 | @rollup/plugin-babel | 6.1.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@rollup/plugin-babel |
 | @rollup/plugin-node-resolve | 16.0.3 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@rollup/plugin-node-resolve |
@@ -301,17 +301,13 @@ licencia incluido en el paquete original dentro de `node_modules/`.
 | @vitejs/plugin-react | 6.2.1 | MIT | desarrollo (directa) | https://www.npmjs.com/package/@vitejs/plugin-react |
 | @vitest/mocker | 5.1.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@vitest/mocker |
 | @vitest/spy | 5.1.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/@vitest/spy |
-| abbrev | 1.1.1 | ISC | desarrollo (transitiva) | https://www.npmjs.com/package/abbrev |
 | acorn | 8.19.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/acorn |
 | ajv | 8.20.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/ajv |
 | ansi-regex | 5.0.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/ansi-regex |
-| ansi-styles | 3.2.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/ansi-styles |
 | ansi-styles | 5.2.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/ansi-styles |
 | aria-query | 5.3.0 | Apache-2.0 | desarrollo (transitiva) | https://www.npmjs.com/package/aria-query |
 | array-buffer-byte-length | 1.0.2 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/array-buffer-byte-length |
-| array-find-index | 1.0.2 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/array-find-index |
 | arraybuffer.prototype.slice | 1.0.4 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/arraybuffer.prototype.slice |
-| asap | 2.0.6 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/asap |
 | assertion-error | 2.0.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/assertion-error |
 | async | 3.2.6 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/async |
 | async-function | 1.0.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/async-function |
@@ -327,7 +323,6 @@ licencia incluido en el paquete original dentro de `node_modules/`.
 | baseline-browser-mapping | 2.11.36 | Apache-2.0 | desarrollo (transitiva) | https://www.npmjs.com/package/baseline-browser-mapping |
 | bcp-47 | 2.1.2 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/bcp-47 |
 | bcp-47-match | 2.0.3 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/bcp-47-match |
-| brace-expansion | 1.1.22 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/brace-expansion |
 | brace-expansion | 2.1.8 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/brace-expansion |
 | brace-expansion | 5.0.13 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/brace-expansion |
 | browserslist | 4.29.5 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/browserslist |
@@ -337,12 +332,8 @@ licencia incluido en el paquete original dentro de `node_modules/`.
 | call-bound | 1.0.4 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/call-bound |
 | caniuse-lite | 1.0.30001826 | CC-BY-4.0 | desarrollo (transitiva) | https://www.npmjs.com/package/caniuse-lite |
 | chai | 6.3.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/chai |
-| chalk | 2.4.2 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/chalk |
-| color-convert | 1.9.3 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/color-convert |
-| color-name | 1.1.3 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/color-name |
 | commander | 2.20.3 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/commander |
 | common-tags | 1.8.2 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/common-tags |
-| concat-map | 0.0.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/concat-map |
 | convert-source-map | 2.0.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/convert-source-map |
 | core-js-compat | 3.51.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/core-js-compat |
 | crypto-random-string | 2.0.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/crypto-random-string |
@@ -352,9 +343,7 @@ licencia incluido en el paquete original dentro de `node_modules/`.
 | data-view-buffer | 1.0.2 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/data-view-buffer |
 | data-view-byte-length | 1.0.2 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/data-view-byte-length |
 | data-view-byte-offset | 1.0.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/data-view-byte-offset |
-| debug | 3.2.7 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/debug |
 | debug | 4.4.3 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/debug |
-| debuglog | 1.0.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/debuglog |
 | decimal.js | 10.6.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/decimal.js |
 | deepmerge | 4.3.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/deepmerge |
 | define-data-property | 1.1.4 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/define-data-property |
@@ -362,7 +351,6 @@ licencia incluido en el paquete original dentro de `node_modules/`.
 | dequal | 2.0.3 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/dequal |
 | detect-libc | 2.1.2 | Apache-2.0 | desarrollo (transitiva) | https://www.npmjs.com/package/detect-libc |
 | dexie | 4.4.7 | Apache-2.0 | producción (directa) | https://www.npmjs.com/package/dexie |
-| dezalgo | 1.0.4 | ISC | desarrollo (transitiva) | https://www.npmjs.com/package/dezalgo |
 | dom-accessibility-api | 0.5.16 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/dom-accessibility-api |
 | dom-accessibility-api | 0.6.3 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/dom-accessibility-api |
 | dunder-proto | 1.0.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/dunder-proto |
@@ -379,7 +367,6 @@ licencia incluido en el paquete original dentro de `node_modules/`.
 | es-to-primitive | 1.3.4 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/es-to-primitive |
 | esbuild | 0.28.2 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/esbuild |
 | escalade | 3.2.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/escalade |
-| escape-string-regexp | 1.0.5 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/escape-string-regexp |
 | estree-walker | 2.0.2 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/estree-walker |
 | estree-walker | 3.0.3 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/estree-walker |
 | esutils | 2.0.3 | BSD-2-Clause | desarrollo (transitiva) | https://www.npmjs.com/package/esutils |
@@ -393,7 +380,6 @@ licencia incluido en el paquete original dentro de `node_modules/`.
 | filelist | 1.0.6 | Apache-2.0 | desarrollo (transitiva) | https://www.npmjs.com/package/filelist |
 | for-each | 0.3.5 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/for-each |
 | fs-extra | 9.1.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/fs-extra |
-| fs.realpath | 1.0.0 | ISC | desarrollo (transitiva) | https://www.npmjs.com/package/fs.realpath |
 | fsevents | 2.3.3 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/fsevents |
 | function-bind | 1.1.2 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/function-bind |
 | function.prototype.name | 1.2.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/function.prototype.name |
@@ -405,23 +391,18 @@ licencia incluido en el paquete original dentro de `node_modules/`.
 | get-proto | 1.0.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/get-proto |
 | get-symbol-description | 1.1.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/get-symbol-description |
 | glob | 14.0.6 | BlueOak-1.0.0 | desarrollo (transitiva) | https://www.npmjs.com/package/glob |
-| glob | 7.2.3 | ISC | desarrollo (transitiva) | https://www.npmjs.com/package/glob |
 | globalthis | 1.0.4 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/globalthis |
 | gopd | 1.2.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/gopd |
 | graceful-fs | 4.2.11 | ISC | desarrollo (transitiva) | https://www.npmjs.com/package/graceful-fs |
 | has-bigints | 1.1.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/has-bigints |
-| has-flag | 3.0.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/has-flag |
 | has-property-descriptors | 1.0.2 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/has-property-descriptors |
 | has-proto | 1.2.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/has-proto |
 | has-symbols | 1.1.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/has-symbols |
 | has-tostringtag | 1.0.2 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/has-tostringtag |
 | hasown | 2.0.4 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/hasown |
-| hosted-git-info | 2.8.9 | ISC | desarrollo (transitiva) | https://www.npmjs.com/package/hosted-git-info |
 | html-encoding-sniffer | 7.0.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/html-encoding-sniffer |
 | idb | 7.1.1 | ISC | desarrollo (transitiva) | https://www.npmjs.com/package/idb |
 | indent-string | 4.0.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/indent-string |
-| inflight | 1.0.6 | ISC | desarrollo (transitiva) | https://www.npmjs.com/package/inflight |
-| inherits | 2.0.4 | ISC | desarrollo (transitiva) | https://www.npmjs.com/package/inherits |
 | internal-slot | 1.1.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/internal-slot |
 | is-alphabetical | 2.0.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/is-alphabetical |
 | is-alphanumerical | 2.0.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/is-alphanumerical |
@@ -468,13 +449,11 @@ licencia incluido en el paquete original dentro de `node_modules/`.
 | jscpd-windows-x64-msvc | 5.4.3 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/jscpd-windows-x64-msvc |
 | jsdom | 31.0.0 | MIT | desarrollo (directa) | https://www.npmjs.com/package/jsdom |
 | jsesc | 3.1.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/jsesc |
-| json-parse-even-better-errors | 2.3.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/json-parse-even-better-errors |
 | json-schema-traverse | 1.0.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/json-schema-traverse |
 | json5 | 2.2.3 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/json5 |
 | jsonfile | 6.2.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/jsonfile |
 | jsonpointer | 5.0.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/jsonpointer |
 | leven | 3.1.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/leven |
-| license-checker | 25.0.1 | BSD-3-Clause | desarrollo (directa) | https://www.npmjs.com/package/license-checker |
 | lightningcss | 1.33.0 | MPL-2.0 | desarrollo (transitiva) | https://www.npmjs.com/package/lightningcss |
 | lightningcss-android-arm64 | 1.33.0 | MPL-2.0 | desarrollo (transitiva) | https://www.npmjs.com/package/lightningcss-android-arm64 |
 | lightningcss-darwin-arm64 | 1.33.0 | MPL-2.0 | desarrollo (transitiva) | https://www.npmjs.com/package/lightningcss-darwin-arm64 |
@@ -495,30 +474,20 @@ licencia incluido en el paquete original dentro de `node_modules/`.
 | magic-string | 1.4.5 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/magic-string |
 | math-intrinsics | 1.1.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/math-intrinsics |
 | min-indent | 1.0.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/min-indent |
-| minimatch | 11.0.8 | BlueOak-1.0.0 | desarrollo (transitiva) | https://www.npmjs.com/package/minimatch |
-| minimatch | 3.1.5 | ISC | desarrollo (transitiva) | https://www.npmjs.com/package/minimatch |
+| minimatch | 11.0.18 | BlueOak-1.0.0 | desarrollo (transitiva) | https://www.npmjs.com/package/minimatch |
 | minimatch | 5.1.9 | ISC | desarrollo (transitiva) | https://www.npmjs.com/package/minimatch |
-| minimist | 1.2.8 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/minimist |
 | minipass | 7.1.3 | BlueOak-1.0.0 | desarrollo (transitiva) | https://www.npmjs.com/package/minipass |
-| mkdirp | 0.5.6 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/mkdirp |
 | ms | 2.1.3 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/ms |
 | nanoid | 3.3.20 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/nanoid |
+| napi-windows-process-start-time | 0.1.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/napi-windows-process-start-time |
 | node-releases | 2.0.63 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/node-releases |
-| nopt | 4.0.3 | ISC | desarrollo (transitiva) | https://www.npmjs.com/package/nopt |
-| normalize-package-data | 2.5.0 | BSD-2-Clause | desarrollo (transitiva) | https://www.npmjs.com/package/normalize-package-data |
-| npm-normalize-package-bin | 1.0.1 | ISC | desarrollo (transitiva) | https://www.npmjs.com/package/npm-normalize-package-bin |
 | object-inspect | 1.13.4 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/object-inspect |
 | object-keys | 1.1.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/object-keys |
 | object.assign | 4.1.7 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/object.assign |
 | obug | 3.0.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/obug |
-| once | 1.4.0 | ISC | desarrollo (transitiva) | https://www.npmjs.com/package/once |
-| os-homedir | 1.0.2 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/os-homedir |
-| os-tmpdir | 1.0.2 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/os-tmpdir |
-| osenv | 0.1.5 | ISC | desarrollo (transitiva) | https://www.npmjs.com/package/osenv |
 | own-keys | 1.0.2 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/own-keys |
 | parse5 | 8.1.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/parse5 |
 | parse5-parser-stream | 8.1.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/parse5-parser-stream |
-| path-is-absolute | 1.0.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/path-is-absolute |
 | path-parse | 1.0.7 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/path-parse |
 | path-scurry | 3.0.0 | BlueOak-1.0.0 | desarrollo (transitiva) | https://www.npmjs.com/package/path-scurry |
 | picocolors | 1.1.1 | ISC | desarrollo (transitiva) | https://www.npmjs.com/package/picocolors |
@@ -526,7 +495,7 @@ licencia incluido en el paquete original dentro de `node_modules/`.
 | playwright | 1.65.0 | Apache-2.0 | desarrollo (transitiva) | https://www.npmjs.com/package/playwright |
 | playwright-core | 1.65.0 | Apache-2.0 | desarrollo (transitiva) | https://www.npmjs.com/package/playwright-core |
 | possible-typed-array-names | 1.1.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/possible-typed-array-names |
-| postcss | 8.5.32 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/postcss |
+| postcss | 8.5.35 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/postcss |
 | pretty-bytes | 5.6.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/pretty-bytes |
 | pretty-bytes | 6.1.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/pretty-bytes |
 | pretty-format | 27.5.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/pretty-format |
@@ -534,9 +503,6 @@ licencia incluido en el paquete original dentro de `node_modules/`.
 | react | 19.3.1 | MIT | producción (directa) | https://www.npmjs.com/package/react |
 | react-dom | 19.3.1 | MIT | producción (directa) | https://www.npmjs.com/package/react-dom |
 | react-is | 17.0.2 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/react-is |
-| read-installed | 4.0.3 | ISC | desarrollo (transitiva) | https://www.npmjs.com/package/read-installed |
-| read-package-json | 2.1.2 | ISC | desarrollo (transitiva) | https://www.npmjs.com/package/read-package-json |
-| readdir-scoped-modules | 1.1.0 | ISC | desarrollo (transitiva) | https://www.npmjs.com/package/readdir-scoped-modules |
 | redent | 3.0.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/redent |
 | reflect.getprototypeof | 1.0.10 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/reflect.getprototypeof |
 | regenerate | 1.5.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/regenerate |
@@ -547,14 +513,13 @@ licencia incluido en el paquete original dentro de `node_modules/`.
 | regjsparser | 0.14.1 | BSD-2-Clause | desarrollo (transitiva) | https://www.npmjs.com/package/regjsparser |
 | require-from-string | 2.0.2 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/require-from-string |
 | resolve | 1.22.14 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/resolve |
-| rolldown | 1.2.16 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/rolldown |
+| rolldown | 1.5.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/rolldown |
 | rollup | 4.68.2 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/rollup |
 | safe-array-concat | 1.1.4 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/safe-array-concat |
 | safe-push-apply | 1.0.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/safe-push-apply |
 | safe-regex-test | 1.1.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/safe-regex-test |
 | saxes | 6.0.0 | ISC | desarrollo (transitiva) | https://www.npmjs.com/package/saxes |
 | scheduler | 0.28.0 | MIT | producción (transitiva) | https://www.npmjs.com/package/scheduler |
-| semver | 5.7.3 | ISC | desarrollo (transitiva) | https://www.npmjs.com/package/semver |
 | semver | 6.3.2 | ISC | desarrollo (transitiva) | https://www.npmjs.com/package/semver |
 | serialize-javascript | 7.1.4 | BSD-3-Clause | desarrollo (transitiva) | https://www.npmjs.com/package/serialize-javascript |
 | set-function-length | 1.2.2 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/set-function-length |
@@ -564,19 +529,11 @@ licencia incluido en el paquete original dentro de `node_modules/`.
 | side-channel-list | 1.0.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/side-channel-list |
 | side-channel-map | 1.0.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/side-channel-map |
 | side-channel-weakmap | 1.0.2 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/side-channel-weakmap |
-| slide | 1.1.6 | ISC | desarrollo (transitiva) | https://www.npmjs.com/package/slide |
 | smob | 1.6.2 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/smob |
 | source-map | 0.6.1 | BSD-3-Clause | desarrollo (transitiva) | https://www.npmjs.com/package/source-map |
 | source-map | 0.8.0 | BSD-3-Clause | desarrollo (transitiva) | https://www.npmjs.com/package/source-map |
-| source-map-js | 1.2.2 | BSD-3-Clause | desarrollo (transitiva) | https://www.npmjs.com/package/source-map-js |
+| source-map-js | 1.3.0 | BSD-3-Clause | desarrollo (transitiva) | https://www.npmjs.com/package/source-map-js |
 | source-map-support | 0.5.21 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/source-map-support |
-| spdx-compare | 1.0.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/spdx-compare |
-| spdx-correct | 3.2.0 | Apache-2.0 | desarrollo (transitiva) | https://www.npmjs.com/package/spdx-correct |
-| spdx-exceptions | 2.5.0 | CC-BY-3.0 | desarrollo (transitiva) | https://www.npmjs.com/package/spdx-exceptions |
-| spdx-expression-parse | 3.0.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/spdx-expression-parse |
-| spdx-license-ids | 3.0.24 | CC0-1.0 | desarrollo (transitiva) | https://www.npmjs.com/package/spdx-license-ids |
-| spdx-ranges | 2.1.1 | (MIT AND CC-BY-3.0) | desarrollo (transitiva) | https://www.npmjs.com/package/spdx-ranges |
-| spdx-satisfies | 4.0.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/spdx-satisfies |
 | standardized-audio-context | 25.3.77 | MIT | producción (transitiva) | https://www.npmjs.com/package/standardized-audio-context |
 | std-env | 4.3.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/std-env |
 | stop-iteration-iterator | 1.1.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/stop-iteration-iterator |
@@ -587,11 +544,10 @@ licencia incluido en el paquete original dentro de `node_modules/`.
 | stringify-object | 3.3.0 | BSD-2-Clause | desarrollo (transitiva) | https://www.npmjs.com/package/stringify-object |
 | strip-comments | 2.0.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/strip-comments |
 | strip-indent | 3.0.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/strip-indent |
-| supports-color | 5.5.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/supports-color |
 | supports-preserve-symlinks-flag | 1.0.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/supports-preserve-symlinks-flag |
 | temp-dir | 2.0.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/temp-dir |
 | tempy | 0.6.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/tempy |
-| terser | 5.51.2 | BSD-2-Clause | desarrollo (transitiva) | https://www.npmjs.com/package/terser |
+| terser | 5.51.4 | BSD-2-Clause | desarrollo (transitiva) | https://www.npmjs.com/package/terser |
 | tinybench | 6.2.3 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/tinybench |
 | tinyexec | 1.3.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/tinyexec |
 | tinyglobby | 0.2.17 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/tinyglobby |
@@ -601,7 +557,6 @@ licencia incluido en el paquete original dentro de `node_modules/`.
 | tone | 15.1.22 | MIT | producción (directa) | https://www.npmjs.com/package/tone |
 | tough-cookie | 6.1.0 | BSD-3-Clause | desarrollo (transitiva) | https://www.npmjs.com/package/tough-cookie |
 | tr46 | 7.0.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/tr46 |
-| treeify | 1.1.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/treeify |
 | ts-fsrs | 6.0.0 | MIT | producción (directa) | https://www.npmjs.com/package/ts-fsrs |
 | tslib | 2.9.1 | 0BSD | producción (transitiva) | https://www.npmjs.com/package/tslib |
 | tsx | 4.23.15 | MIT | desarrollo (directa) | https://www.npmjs.com/package/tsx |
@@ -622,10 +577,8 @@ licencia incluido en el paquete original dentro de `node_modules/`.
 | universalify | 2.0.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/universalify |
 | upath | 1.2.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/upath |
 | update-browserslist-db | 1.3.4 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/update-browserslist-db |
-| util-extend | 1.0.3 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/util-extend |
-| validate-npm-package-license | 3.0.4 | Apache-2.0 | desarrollo (transitiva) | https://www.npmjs.com/package/validate-npm-package-license |
 | vexflow | 5.0.0 | MIT | producción (directa) | https://www.npmjs.com/package/vexflow |
-| vite | 8.3.6 | MIT | desarrollo (directa) | https://www.npmjs.com/package/vite |
+| vite | 8.4.4 | MIT | desarrollo (directa) | https://www.npmjs.com/package/vite |
 | vite-plugin-pwa | 2.0.0 | MIT | desarrollo (directa) | https://www.npmjs.com/package/vite-plugin-pwa |
 | vitest | 5.1.0 | MIT | desarrollo (directa) | https://www.npmjs.com/package/vitest |
 | w3c-xmlserializer | 6.0.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/w3c-xmlserializer |
@@ -653,7 +606,6 @@ licencia incluido en el paquete original dentro de `node_modules/`.
 | workbox-streams | 7.4.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/workbox-streams |
 | workbox-sw | 7.4.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/workbox-sw |
 | workbox-window | 7.4.1 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/workbox-window |
-| wrappy | 1.0.2 | ISC | desarrollo (transitiva) | https://www.npmjs.com/package/wrappy |
 | xml-name-validator | 5.0.0 | Apache-2.0 | desarrollo (transitiva) | https://www.npmjs.com/package/xml-name-validator |
 | xmlchars | 2.2.0 | MIT | desarrollo (transitiva) | https://www.npmjs.com/package/xmlchars |
 | yallist | 3.1.1 | ISC | desarrollo (transitiva) | https://www.npmjs.com/package/yallist |
@@ -665,22 +617,19 @@ licencia incluido en el paquete original dentro de `node_modules/`.
 <!-- licenses:start -->
 | Licencia | Paquetes |
 |---|---:|
-| (MIT AND CC-BY-3.0) | 1 |
 | (MIT OR CC0-1.0) | 1 |
 | 0BSD | 1 |
-| Apache-2.0 | 37 |
+| Apache-2.0 | 35 |
 | BlueOak-1.0.0 | 6 |
-| BSD-2-Clause | 7 |
-| BSD-3-Clause | 8 |
-| CC-BY-3.0 | 1 |
+| BSD-2-Clause | 6 |
+| BSD-3-Clause | 7 |
 | CC-BY-4.0 | 1 |
-| CC0-1.0 | 1 |
-| ISC | 29 |
-| MIT | 493 |
+| ISC | 11 |
+| MIT | 471 |
 | MPL-2.0 | 13 |
 <!-- licenses:end -->
 
-Total: **599 paquetes**.
+Total: **552 paquetes**.
 
 ## Notas sobre licencias
 

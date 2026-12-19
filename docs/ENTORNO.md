@@ -74,7 +74,7 @@
 | license-checker | ^25.0.1 | BSD-3-Clause | dev |
 | tsx | 4.23.15 | MIT | dev |
 | typescript | 7.0.2 | Apache-2.0 | dev |
-| vite | 8.3.6 | MIT | dev |
+| vite | 8.4.4 | MIT | dev |
 | vite-plugin-pwa | ^2.0.0 | MIT | dev |
 | vitest | 5.1.0 | MIT | dev |
 

@@ -1,5 +1,5 @@
-import { createRequire } from 'node:module'
-import { dirname, resolve } from 'node:path'
+import { existsSync, readFileSync } from 'node:fs'
+import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 /**
@@ -139,28 +139,70 @@ export function auditAgainstDoc(
   return { errors }
 }
 
-/** Ejecuta license-checker sobre las dependencias de producción. */
+interface InstalledPackageJson {
+  name?: string
+  version?: string
+  license?: unknown
+  licenses?: unknown
+  dependencies?: Record<string, string>
+}
+
+/** Busca `node_modules/<name>/package.json` subiendo desde el paquete que lo pide. */
+function resolveInstalledPackageJson(
+  name: string,
+  from: string,
+): string | undefined {
+  let dir = from
+  while (true) {
+    const candidate = join(dir, 'node_modules', name, 'package.json')
+    if (existsSync(candidate)) return candidate
+    const parent = dirname(dir)
+    if (parent === dir) return undefined
+    dir = parent
+  }
+}
+
+/**
+ * Lee las licencias de las dependencias de producción recorriendo el árbol
+ * instalado desde `package.json`.
+ *
+ * Sustituye a `license-checker`: su cadena `read-installed → read-package-json
+ * → glob@7` arrastra un aviso de seguridad sin corrección y ya está deprecada.
+ */
 export function collectProductionLicenses(): Promise<
   Record<string, PackageLicense>
 > {
-  const require = createRequire(import.meta.url)
-  const checker = require('license-checker') as {
-    init: (
-      options: Record<string, unknown>,
-      callback: (error: Error | null, packages: Record<string, PackageLicense>) => void,
-    ) => void
+  const rootPackage = JSON.parse(
+    readFileSync(resolve(ROOT, 'package.json'), 'utf8'),
+  ) as InstalledPackageJson
+
+  const packages: Record<string, PackageLicense> = {}
+  const seen = new Set<string>()
+  const queue: Array<{ name: string; from: string }> = Object.keys(
+    rootPackage.dependencies ?? {},
+  ).map((name) => ({ name, from: ROOT }))
+
+  while (queue.length > 0) {
+    const entry = queue.shift()
+    if (!entry || seen.has(entry.name)) continue
+    seen.add(entry.name)
+
+    const packageJsonPath = resolveInstalledPackageJson(entry.name, entry.from)
+    if (!packageJsonPath) continue
+
+    const installed = JSON.parse(
+      readFileSync(packageJsonPath, 'utf8'),
+    ) as InstalledPackageJson
+    if (!installed.name || !installed.version) continue
+
+    packages[`${installed.name}@${installed.version}`] = {
+      licenses: installed.license ?? installed.licenses,
+    }
+
+    for (const dependency of Object.keys(installed.dependencies ?? {})) {
+      queue.push({ name: dependency, from: dirname(packageJsonPath) })
+    }
   }
 
-  return new Promise((resolvePromise, reject) => {
-    checker.init(
-      {
-        start: ROOT,
-        production: true,
-        json: true,
-        excludePrivatePackages: true,
-      },
-      (error, packages) =>
-        error ? reject(error) : resolvePromise(packages ?? {}),
-    )
-  })
+  return Promise.resolve(packages)
 }
