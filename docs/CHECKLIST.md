@@ -5,9 +5,9 @@
 ## PUNTO DE REANUDACIÓN
 
 - **Tarea actual:** F7-023
-- **Última verificada en verde:** F7-022 (`58838d5`, 2026-11-22T05:47:47-03:00)
-- **Actualizado:** 2026-11-22T06:10:00-03:00
-- **Fase:** F7 — corrección posterior al despliegue: tarjetas de lista pegadas y primera fila más alta
+- **Última verificada en verde:** F7-025 (`1de9599`, 2026-12-19T00:50:34-03:00)
+- **Actualizado:** 2026-12-19T00:50:34-03:00
+- **Fase:** F7 — PNB, jerarquía visual y contenido pedagógico; F7-023 sigue en curso
 - **Nota:** El usuario confirmó que el primer elemento sigue viéndose truncado. La causa restante no son las reglas `:first-child` (ya eliminadas), sino los contenedores de tarjetas con `gap: 0`: la cola de repaso, la práctica y las filas de lección se tocan, y sus esquinas redondeadas se recortan entre sí. Además, la primera fila de lección es la única enlazada y el `min-height` del enlace la estira a 76 px frente a 59,6 px del resto. F7-023 separa las tarjetas y uniforma la altura de las filas. **F6-054** sigue abierta para el reporte manual del usuario.
 
 ## LEYENDA
@@ -1804,6 +1804,18 @@ Quedó funcionando:
   - Deps: F7-022 · Red: no
   - Progreso (2026-11-22T06:10:00-03:00): ✔ causa reproducida con datos reales (cola de repaso y curso) · ◻ separación de tarjetas · ◻ altura uniforme de las filas · ◻ capturas, suite y build · ◻ cierre, push y workflow
   - Archivos tocados: docs/CHECKLIST.md
+- [x] **F7-024** — Aplicar PNB y corregir la jerarquía visual de toda la UI
+  - Aceptación: los controles usan superficie sin borde ni sombra (PNB) con tokens adaptados; ningún elemento fijo tapa contenido; nav y pestañas no recortan el ítem activo; sombras oscuras propias del tema; escala tipográfica tokenizada; lección con jerarquía prosa/medios/práctica; repertorio con filtros; ajustes por secciones. Verificado con capturas 390/768/1280 en claro y oscuro.
+  - Deps: F7-022 · Red: no
+  - Progreso (2026-12-19T00:50:34-03:00): ✔ capa PNB + test · ✔ sin solapamientos · ✔ nav y pestañas envuelven · ✔ sombras oscuras · ✔ tipografía · ✔ repertorio · ✔ ajustes · ✔ 1903 tests, build y budget en verde
+  - Archivos tocados: src/styles.css, src/App.tsx, src/components/ScrollControls.tsx, src/components/SettingsPanel.tsx, src/components/LoadForecastPanel.tsx, src/pages/RepertoirePage.tsx, src/state/settings.tsx, tests/scroll-controls.test.tsx, tests/theme.test.ts, tests/typography-scale.test.ts, tests/pnb.test.ts, tests/repertoire-page-filter.test.tsx, .agents/skills/interfaz-moderna/SKILL.md
+  - Commit: 146b49f · 2026-12-19T00:50:34-03:00
+- [x] **F7-025** — Heurístico de complementos y enriquecimiento de las 79 lecciones
+  - Aceptación: cada lección tiene un complemento (curiosidad, efeméride, truco, error común, ciencia o escucha) elegido por el heurístico; ES/EN a la par; dato con fuente y validado según la skill de investigación; `validate:content` y los tests de cada módulo en verde.
+  - Deps: F7-024 · Red: no
+  - Progreso (2026-12-19T00:50:34-03:00): ✔ script heurístico + test · ✔ M0-M8 79/79 lecciones · ✔ fuentes registradas por módulo · ✔ validate:content · ✔ 1903 tests, build y budget en verde
+  - Archivos tocados: content/lessons/*.json, scripts/suggest-lesson-complements.ts, tests/lesson-complement.test.ts, .agents/skills/investigacion-foros/SKILL.md, .agents/skills/lecciones-modulos/SKILL.md
+  - Commit: 1de9599 · 2026-12-19T00:50:34-03:00
 
 ## RESUMEN POR FASE
 
@@ -1816,6 +1828,6 @@ Quedó funcionando:
 | F4 | M5-M6 | 33 | Armonía y forma completas |
 | F5 | M7-M8 y repertorio | 51 | Técnica, estilos y piezas validadas |
 | F6 | PWA, MIDI, calidad, auditoría y despliegue | 55 | Suite, a11y, PWA, auditoría y demo publicada |
-| F7 | MIDI multi-navegador y rediseño visual | 23 | Suite, E2E multi-navegador, presupuesto, QA visual, licencias, correcciones y README |
+| F7 | MIDI multi-navegador y rediseño visual | 25 | Suite, E2E multi-navegador, presupuesto, QA visual, licencias, correcciones y README |
 
-Total: **331 tareas**. Los conteos se verifican con el test de formato del checklist.
+Total: **333 tareas**. Los conteos se verifican con el test de formato del checklist.

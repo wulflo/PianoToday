@@ -2673,3 +2673,19 @@ Bitácora cronológica. Solo se agrega al final. Cada entrada registra fecha-hor
 - Correcciones: las anclas del índice llevaban un guion inicial sobrante porque los encabezados empiezan con emoji; GitHub elimina el emoji y no genera ese guion. Se corrigieron todas y el test lo verifica.
 - Limitaciones: los badges de shields.io son decorativos y muestran datos fijos; la URL se comprobó con la API de GitHub en esta sesión, no con una petición HTTP al sitio publicado.
 - Próximo paso: único pendiente el PUNTO **F6-054**, a la espera del reporte manual del usuario; el push de estos dos últimos cambios y su workflow quedan por ejecutar en este cierre.
+
+## 2026-12-19T00:50:34-03:00 · F7-024
+
+- Acción: se adaptó el protocolo PNB de la skill de diseño de SinNotas a `interfaz-moderna` y se aplicó a toda la UI como capa final de `src/styles.css`: contenedores y controles sin borde ni sombra, relleno de acento medido (30 % claro / 22 % oscuro), campos hundidos y estados activos sólidos. Los atajos de scroll pasan al flujo en móvil, la nav y las pestañas envuelven en vez de recortar, el tema oscuro usa sombras propias, la escala tipográfica quedó tokenizada (67 valores sueltos), la marca dejó de competir con el h1, la lección diferencia prosa/medios/práctica, el repertorio ganó búsqueda y filtros por nivel, y Ajustes se agrupó por secciones con swatches de 44 px.
+- Resultado: typecheck OK; 271 archivos / 1894 tests en verde en su momento y 1903 tras el resto del lote; build OK; presupuesto 282,44 kB gzip (< 300 kB). Commit `146b49f`.
+- Correcciones: el tema oscuro no se aplicaba por `data-theme`; se auditó sembrando `pdc.settings.v1`. La nota de la skill que decía que «system» era inalcanzable era obsoleta y se corrigió.
+- Limitaciones: las capturas viven en `test-results/` (ignorado) y Playwright borra esa carpeta al correr E2E; WebKit no arranca en este host. No se verificó con hardware MIDI ni lector de pantalla.
+- Próximo paso: F7-025.
+
+## 2026-12-19T00:50:34-03:00 · F7-025
+
+- Acción: se creó el heurístico `scripts/suggest-lesson-complements.ts` (señales de texto, secciones y habilidades; bonus por audio/partitura/ejercicios; penalización por repetir el tipo de las dos lecciones anteriores) con `tests/lesson-complement.test.ts`. Se enriquecieron las 79 lecciones de M0-M8 con un complemento cada una (curiosidad, escucha, truco, error común, ciencia del aprendizaje o historia/efeméride), en ES/EN, como sección de callout. Cada dato se contrastó con fuentes oficiales o de referencia (IMSLP, Britannica, Grove/Oxford, Treccani, RISM, catálogos temáticos, estudios de psicología del aprendizaje) y se marcó como convención cuando era truco o mnemotecnia.
+- Resultado: `validate:content` OK (9 módulos, 79 lecciones, 720 ejercicios, 67 habilidades, 28 piezas); tests de los nueve módulos en verde; 273 archivos / 1903 tests; build OK; presupuesto 282,45 kB gzip. Commit `1de9599`.
+- Correcciones: las efemérides ligadas al día se descartaron a favor de hechos atemporales o aniversarios redondos porque la lección es estática; el heurístico no propone efemérides sin una fecha o hecho datable.
+- Limitaciones: el esquema de lección no tiene campo de fuente, así que las URLs quedan en los informes de sesión y no dentro del JSON; la traducción EN se revisó por longitud, no por un hablante nativo.
+- Próximo paso: F7-023 sigue en curso; F6-054 espera el reporte manual del usuario.
