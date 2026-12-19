@@ -54,34 +54,39 @@ export function LoadForecastPanel({
       <h2 id="load-title">{t('load.title')}</h2>
       <p className="muted">{t('load.lead', { days: FORECAST_DAYS })}</p>
 
-      <ul className="load-forecast" aria-label={t('load.title')}>
-        {forecast.days.map((day) => (
-          <li key={day.date} className="load-day">
-            <span className="load-day-label">
-              {day.offset === 0
-                ? t('load.today')
-                : day.offset === 1
-                  ? t('load.tomorrow')
-                  : t('load.inDays', { count: day.offset })}
-            </span>
-            <span
-              className="load-bar"
-              role="img"
-              aria-label={t('load.dayCount', { date: day.date, count: day.due })}
-            >
-              <span style={{ width: `${(day.due / maxDue) * 100}%` }} />
-            </span>
-            <span className="load-day-count">{day.due}</span>
-          </li>
-        ))}
-      </ul>
+      {forecast.total > 0 ? (
+        <>
+          <ul className="load-forecast" aria-label={t('load.title')}>
+            {forecast.days.map((day) => (
+              <li key={day.date} className="load-day">
+                <span className="load-day-label">
+                  {day.offset === 0
+                    ? t('load.today')
+                    : day.offset === 1
+                      ? t('load.tomorrow')
+                      : t('load.inDays', { count: day.offset })}
+                </span>
+                <span
+                  className="load-bar"
+                  role="img"
+                  aria-label={t('load.dayCount', { date: day.date, count: day.due })}
+                >
+                  <span style={{ width: `${(day.due / maxDue) * 100}%` }} />
+                </span>
+                <span className="load-day-count">{day.due}</span>
+              </li>
+            ))}
+          </ul>
 
-      <p className="load-summary">
-        {t('load.overdue', { count: forecast.overdue })} ·{' '}
-        {t('load.scheduled', { count: forecast.scheduled })} ·{' '}
-        {t('load.total', { count: forecast.total })}
-      </p>
-      {forecast.total === 0 && <p className="muted">{t('load.empty')}</p>}
+          <p className="load-summary">
+            {t('load.overdue', { count: forecast.overdue })} ·{' '}
+            {t('load.scheduled', { count: forecast.scheduled })} ·{' '}
+            {t('load.total', { count: forecast.total })}
+          </p>
+        </>
+      ) : (
+        <p className="muted">{t('load.empty')}</p>
+      )}
 
       <label className="field load-cap">
         <span>

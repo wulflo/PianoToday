@@ -57,7 +57,8 @@ describe('ADR-050 — escala tipográfica', () => {
   })
 
   it('mantiene la marca por debajo del h1 y unifica los tamaños de control', () => {
-    expect(css).toContain('font-size: clamp(2rem, 4vw, 3rem)')
+    expect(css).toContain('font-size: clamp(var(--type-lg), 3vw, var(--type-xl))')
+    expect(css).not.toContain('font-size: clamp(2rem, 4vw, 3rem)')
     expect(
       css.match(/font-size: var\(--type-base\)/g)?.length ?? 0,
     ).toBeGreaterThanOrEqual(3)

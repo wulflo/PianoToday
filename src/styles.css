@@ -58,7 +58,7 @@
   --piano-black: #20232a;
   --piano-black-text: #f7f5f0;
   --piano-black-shadow: #0c0d10;
-  --piano-highlight-white: color-mix(in srgb, var(--primary-container) 92%, var(--piano-white));
+  --piano-highlight-white: color-mix(in srgb, var(--primary) 20%, var(--piano-white));
   --piano-highlight-black: color-mix(in srgb, var(--primary) 38%, var(--piano-black));
   --piano-highlight-white-pressed: color-mix(in srgb, var(--primary) 86%, var(--piano-white));
   --piano-highlight-black-pressed: color-mix(in srgb, var(--primary) 58%, var(--piano-black));
@@ -158,12 +158,15 @@
     --piano-black: #20232a;
     --piano-black-text: #f7f5f0;
     --piano-black-shadow: #0c0d10;
-    --piano-highlight-white: color-mix(in srgb, var(--primary-container) 38%, var(--piano-white));
+    --piano-highlight-white: color-mix(in srgb, var(--primary) 28%, var(--piano-white));
     --piano-highlight-black: color-mix(in srgb, var(--primary) 26%, var(--piano-black));
     --piano-highlight-white-pressed: color-mix(in srgb, var(--primary) 72%, var(--piano-white));
     --piano-highlight-black-pressed: color-mix(in srgb, var(--primary) 42%, var(--piano-black));
     --focus: #9fd3bd;
-    --shadow: 42 34 26;
+    --shadow: 0 0 0;
+    --elev-1: 0 1px 2px rgb(0 0 0 / 0.4);
+    --elev-2: 0 2px 8px rgb(0 0 0 / 0.45);
+    --elev-3: 0 8px 24px rgb(0 0 0 / 0.5);
   }
 }
 
@@ -216,12 +219,15 @@
   --piano-black: #20232a;
   --piano-black-text: #f7f5f0;
   --piano-black-shadow: #0c0d10;
-  --piano-highlight-white: color-mix(in srgb, var(--primary-container) 38%, var(--piano-white));
+  --piano-highlight-white: color-mix(in srgb, var(--primary) 28%, var(--piano-white));
   --piano-highlight-black: color-mix(in srgb, var(--primary) 26%, var(--piano-black));
   --piano-highlight-white-pressed: color-mix(in srgb, var(--primary) 72%, var(--piano-white));
   --piano-highlight-black-pressed: color-mix(in srgb, var(--primary) 42%, var(--piano-black));
   --focus: #9fd3bd;
-  --shadow: 42 34 26;
+  --shadow: 0 0 0;
+  --elev-1: 0 1px 2px rgb(0 0 0 / 0.4);
+  --elev-2: 0 2px 8px rgb(0 0 0 / 0.45);
+  --elev-3: 0 8px 24px rgb(0 0 0 / 0.5);
 }
 
 * {
@@ -273,7 +279,7 @@ code {
 
 .brand {
   margin: 0;
-  font-size: 1.15rem;
+  font-size: var(--type-md);
   font-weight: 700;
   letter-spacing: -0.02em;
 }
@@ -306,7 +312,7 @@ code {
   border: 1px solid transparent;
   border-radius: var(--radius-lg);
   color: var(--muted);
-  font-size: 0.9rem;
+  font-size: var(--type-sm);
   font-weight: 600;
   text-decoration: none;
 }
@@ -370,7 +376,7 @@ code {
 .eyebrow {
   margin: 0 0 0.5rem;
   color: var(--accent);
-  font-size: 0.8rem;
+  font-size: var(--type-xs);
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -440,7 +446,7 @@ h3 {
 
 .muted {
   color: var(--muted);
-  font-size: 0.9rem;
+  font-size: var(--type-sm);
 }
 
 .site-footer {
@@ -448,7 +454,7 @@ h3 {
   padding-top: 1rem;
   border-top: 1px solid var(--border);
   color: var(--muted);
-  font-size: 0.8rem;
+  font-size: var(--type-xs);
 }
 
 /* Enlace de salto: invisible hasta que recibe foco con el teclado. */
@@ -500,7 +506,7 @@ h3 {
 
 .keyboard-header h2 {
   margin: 0;
-  font-size: 1rem;
+  font-size: var(--type-base);
 }
 
 .keyboard-header .muted {
@@ -583,13 +589,13 @@ h3 {
   align-items: center;
   justify-content: center;
   gap: 0;
-  padding: 0.08rem 0.22rem;
+  padding: 0.12rem 0.3rem;
   border-radius: 999px;
   background: var(--error-container);
   color: var(--error);
   transform: translateX(-50%);
   pointer-events: none;
-  font-size: clamp(0.4rem, 1vw, 0.55rem);
+  font-size: var(--type-xs);
   font-weight: 800;
   line-height: 1;
   white-space: nowrap;
@@ -611,13 +617,14 @@ h3 {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: clamp(0.58rem, 1.5vw, 0.82rem);
+  font-size: var(--type-sm);
 }
 
 .key-fingering-hand {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  font-size: 0.625rem;
   opacity: 0.85;
 }
 
@@ -625,7 +632,7 @@ h3 {
    debajo de las teclas negras, que si no lo taparían al superponerse. */
 .piano-key-white .key-fingering {
   top: auto;
-  bottom: 1.35rem;
+  bottom: 2rem;
   left: 0.3rem;
   transform: none;
 }
@@ -636,12 +643,12 @@ h3 {
 
 .keyboard-fingering-legend {
   margin: 0.25rem 0 0;
-  font-size: 0.78rem;
+  font-size: var(--type-xs);
 }
 
 .key-name {
   max-width: 100%;
-  font-size: clamp(0.48rem, 1.4vw, 0.72rem);
+  font-size: clamp(0.6rem, 1.4vw, var(--type-sm));
   font-weight: 700;
   line-height: 1;
   white-space: nowrap;
@@ -680,7 +687,7 @@ h3 {
   display: flex;
   flex-direction: column;
   gap: 0.35rem;
-  font-size: 0.9rem;
+  font-size: var(--type-sm);
 }
 
 .field select,
@@ -734,7 +741,7 @@ h3 {
   align-items: center;
   justify-content: space-between;
   gap: 0.5rem;
-  font-size: 0.85rem;
+  font-size: var(--type-sm);
 }
 
 .keymap-row input {
@@ -865,7 +872,7 @@ h3 {
 .staff-text {
   margin: 0.5rem 0 0;
   color: var(--muted);
-  font-size: 0.9rem;
+  font-size: var(--type-sm);
 }
 
 .staff-text-label {
@@ -876,7 +883,7 @@ h3 {
 .staff-error {
   margin: 0.5rem 0 0;
   color: var(--error);
-  font-size: 0.9rem;
+  font-size: var(--type-sm);
 }
 
 /* --- Reproductor de piezas (F5-023) --- */
@@ -991,7 +998,7 @@ h3 {
 
 .panel-heading .muted {
   margin: 0;
-  font-size: 0.85rem;
+  font-size: var(--type-sm);
 }
 
 .audio-status {
@@ -1005,7 +1012,7 @@ h3 {
   border: 1px solid var(--border);
   border-radius: 0.375rem;
   background: color-mix(in srgb, var(--bg-panel) 75%, var(--bg-tint));
-  font-size: 0.9rem;
+  font-size: var(--type-sm);
 }
 
 .audio-error {
@@ -1053,14 +1060,14 @@ h3 {
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
-  font-size: 0.9rem;
+  font-size: var(--type-sm);
 }
 
 .beat {
   padding: 0.15rem 0.55rem;
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
-  font-size: 0.8rem;
+  font-size: var(--type-xs);
   font-variant-numeric: tabular-nums;
 }
 
@@ -1068,7 +1075,7 @@ h3 {
   margin: 0.5rem 0 0;
   padding-top: 0.75rem;
   border-top: 1px solid var(--border);
-  font-size: 0.92rem;
+  font-size: var(--type-sm);
 }
 
 .error-panel {
@@ -1098,7 +1105,7 @@ h3 {
   grid-template-columns: 6.5rem 1fr 2.5rem;
   align-items: center;
   gap: 0.75rem;
-  font-size: 0.9rem;
+  font-size: var(--type-sm);
 }
 
 .load-day-label {
@@ -1128,7 +1135,7 @@ h3 {
 .load-summary,
 .load-queue {
   margin: 0.5rem 0;
-  font-size: 0.9rem;
+  font-size: var(--type-sm);
 }
 
 .load-queue {
@@ -1144,7 +1151,7 @@ h3 {
 .course-overview {
   margin-top: 1.5rem;
   /* Reserva el espacio del progreso mientras carga para evitar saltos. */
-  min-height: 9.5rem;
+  min-height: 6.5rem;
 }
 
 .hero .page-actions {
@@ -1191,7 +1198,7 @@ h3 {
 
 .module-heading h3 {
   margin: 0;
-  font-size: 1.05rem;
+  font-size: var(--type-base);
 }
 
 .module-code {
@@ -1205,7 +1212,7 @@ h3 {
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   color: var(--muted);
-  font-size: 0.75rem;
+  font-size: var(--type-xs);
   font-weight: 600;
   letter-spacing: 0.02em;
 }
@@ -1228,7 +1235,7 @@ h3 {
 }
 
 .module-progress .muted {
-  font-size: 0.8rem;
+  font-size: var(--type-xs);
   white-space: nowrap;
 }
 
@@ -1267,7 +1274,7 @@ h3 {
   flex-wrap: wrap;
   gap: 0.2rem 0.75rem;
   color: var(--muted);
-  font-size: 0.8rem;
+  font-size: var(--type-xs);
 }
 
 .lesson-status {
@@ -1296,13 +1303,13 @@ h3 {
 
 .style-map-heading h4 {
   margin: 0;
-  font-size: 0.95rem;
+  font-size: var(--type-base);
 }
 
 .style-map-lead {
   margin: 0.5rem 0 0.75rem;
   color: var(--muted);
-  font-size: 0.9rem;
+  font-size: var(--type-sm);
 }
 
 .style-map-list {
@@ -1331,7 +1338,7 @@ h3 {
 
 .style-map-entry-heading h5 {
   margin: 0;
-  font-size: 0.9rem;
+  font-size: var(--type-sm);
 }
 
 .style-map-order {
@@ -1341,23 +1348,23 @@ h3 {
 
 .style-map-focus {
   margin: 0.4rem 0 0.25rem;
-  font-size: 0.88rem;
+  font-size: var(--type-sm);
   font-weight: 600;
 }
 
 .style-map-piece {
   margin: 0.25rem 0;
-  font-size: 0.88rem;
+  font-size: var(--type-sm);
 }
 
 .style-map-pattern {
   margin: 0.15rem 0 0.5rem;
-  font-size: 0.8rem;
+  font-size: var(--type-xs);
 }
 
 .style-map-entry a {
   color: var(--accent);
-  font-size: 0.85rem;
+  font-size: var(--type-sm);
   font-weight: 600;
   text-underline-offset: 0.2em;
 }
@@ -1365,18 +1372,18 @@ h3 {
 .style-map-locked {
   margin: 0;
   color: var(--muted);
-  font-size: 0.8rem;
+  font-size: var(--type-xs);
 }
 
 .style-map-minutes {
   margin: 0.35rem 0 0;
-  font-size: 0.75rem;
+  font-size: var(--type-xs);
 }
 
 .style-map-route {
   margin: 0.85rem 0 0;
   color: var(--muted);
-  font-size: 0.85rem;
+  font-size: var(--type-sm);
 }
 
 /* --- Reproductor de lección (F2-060) --- */
@@ -1386,7 +1393,7 @@ h3 {
   gap: 0.25rem;
   margin-bottom: 0.75rem;
   color: var(--muted);
-  font-size: 0.85rem;
+  font-size: var(--type-sm);
 }
 
 .lesson-breadcrumb a {
@@ -1401,7 +1408,7 @@ h3 {
 .lesson-meta {
   margin: 0.5rem 0 0;
   color: var(--muted);
-  font-size: 0.9rem;
+  font-size: var(--type-sm);
 }
 
 .lesson-player {
@@ -1479,7 +1486,7 @@ h3 {
 .exercise-progress {
   margin: 0 0 0.5rem;
   color: var(--muted);
-  font-size: 0.85rem;
+  font-size: var(--type-sm);
   font-weight: 600;
 }
 
@@ -1492,7 +1499,7 @@ h3 {
 
 .exercise-card h3 {
   margin: 0.25rem 0 0.75rem;
-  font-size: 1.05rem;
+  font-size: var(--type-base);
 }
 
 .exercise-card .staff {
@@ -1511,7 +1518,7 @@ h3 {
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
-  font-size: 0.9rem;
+  font-size: var(--type-sm);
   font-weight: 600;
 }
 
@@ -1541,7 +1548,7 @@ h3 {
   align-items: center;
   gap: 0.6rem;
   margin: 0.4rem 0;
-  font-size: 0.9rem;
+  font-size: var(--type-sm);
   font-weight: 600;
 }
 
@@ -1564,7 +1571,7 @@ h3 {
 
 .voice-leading-panel h4 {
   margin: 0 0 0.3rem;
-  font-size: 0.95rem;
+  font-size: var(--type-base);
 }
 
 .voice-leading-panel p {
@@ -1584,7 +1591,7 @@ h3 {
 .voice-leading-suggestion ul {
   margin: 0.3rem 0;
   padding-left: 1.2rem;
-  font-size: 0.9rem;
+  font-size: var(--type-sm);
 }
 
 .voice-leading-issues li,
@@ -1608,7 +1615,7 @@ h3 {
 .exercise-choices legend {
   padding: 0 0.35rem;
   color: var(--muted);
-  font-size: 0.85rem;
+  font-size: var(--type-sm);
   font-weight: 600;
 }
 
@@ -1684,7 +1691,7 @@ h3 {
 
 .exercise-remember h4 {
   margin: 0 0 0.4rem;
-  font-size: 1rem;
+  font-size: var(--type-base);
 }
 
 .exercise-remember p {
@@ -1701,7 +1708,7 @@ h3 {
 
 .lesson-task h3 {
   margin: 1.25rem 0 0.5rem;
-  font-size: 1rem;
+  font-size: var(--type-base);
 }
 
 .task-fingering {
@@ -1723,7 +1730,7 @@ h3 {
   padding: 0.15rem 0.55rem;
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
-  font-size: 0.85rem;
+  font-size: var(--type-sm);
   font-variant-numeric: tabular-nums;
 }
 
@@ -1734,7 +1741,7 @@ h3 {
   background: var(--bg-tint);
   border-left: 3px solid var(--accent);
   border-radius: 0.25rem;
-  font-size: 0.9rem;
+  font-size: var(--type-sm);
 }
 
 .task-midi-feedback {
@@ -1766,7 +1773,7 @@ h3 {
   background: var(--bg-panel);
   border: 1px dashed var(--border);
   border-radius: 0.375rem;
-  font-size: 0.9rem;
+  font-size: var(--type-sm);
 }
 
 .midi-status.is-connected {
@@ -1943,7 +1950,7 @@ h3 {
 
 .review-item-status {
   color: var(--muted);
-  font-size: 0.8rem;
+  font-size: var(--type-xs);
   font-weight: 600;
   letter-spacing: 0.02em;
   text-transform: uppercase;
@@ -1967,7 +1974,7 @@ h3 {
 
 .review-session h4 {
   margin: 1.25rem 0 0.5rem;
-  font-size: 0.95rem;
+  font-size: var(--type-base);
 }
 
 .review-session-progress {
@@ -2101,7 +2108,7 @@ h3 {
 
 .practice-block-status {
   color: var(--muted);
-  font-size: 0.8rem;
+  font-size: var(--type-xs);
   font-weight: 600;
   letter-spacing: 0.02em;
   text-transform: uppercase;
@@ -2109,7 +2116,7 @@ h3 {
 
 .practice-clock {
   margin: 0.5rem 0 0;
-  font-size: 2.25rem;
+  font-size: var(--type-xl);
   font-variant-numeric: tabular-nums;
   font-weight: 700;
   letter-spacing: 0.02em;
@@ -2152,7 +2159,7 @@ h3 {
 
 .stat-card h3 {
   margin-top: 0;
-  font-size: 0.85rem;
+  font-size: var(--type-sm);
   letter-spacing: 0.02em;
   text-transform: uppercase;
   color: var(--muted);
@@ -2160,7 +2167,7 @@ h3 {
 
 .stat-value {
   margin: 0.35rem 0;
-  font-size: 1.4rem;
+  font-size: var(--type-lg);
   font-weight: 700;
   line-height: 1.2;
 }
@@ -2181,7 +2188,7 @@ h3 {
 
 .stats-section h3 {
   margin: 1.25rem 0 0.5rem;
-  font-size: 0.95rem;
+  font-size: var(--type-base);
 }
 
 .stats-list {
@@ -2309,7 +2316,7 @@ body {
 }
 
 .brand {
-  font-size: 1.3rem;
+  font-size: var(--type-md);
   font-weight: 600;
   letter-spacing: -0.01em;
 }
@@ -2357,7 +2364,7 @@ body {
 
 .eyebrow {
   color: var(--primary);
-  font-size: 0.75rem;
+  font-size: var(--type-xs);
   font-weight: 600;
   letter-spacing: 0.16em;
 }
@@ -2628,7 +2635,7 @@ input[type='range'] {
 }
 
 .midi-status button {
-  font-size: 0.85rem;
+  font-size: var(--type-sm);
 }
 
 /* Diagnóstico MIDI */
@@ -2638,7 +2645,7 @@ input[type='range'] {
 
 .midi-diagnostics h3 {
   margin: 1.25rem 0 0.4rem;
-  font-size: 0.95rem;
+  font-size: var(--type-base);
   font-weight: 600;
 }
 
@@ -2657,7 +2664,7 @@ input[type='range'] {
 
 .midi-diag-grid dt {
   color: var(--muted);
-  font-size: 0.78rem;
+  font-size: var(--type-xs);
   font-weight: 600;
   letter-spacing: 0.02em;
   text-transform: uppercase;
@@ -2696,7 +2703,7 @@ input[type='range'] {
 
 .midi-device-state {
   color: var(--muted);
-  font-size: 0.8rem;
+  font-size: var(--type-xs);
 }
 
 .midi-diag-raw {
@@ -2735,15 +2742,14 @@ input[type='range'] {
   cursor: pointer;
 }
 
-/* F8-008 — Atajos de desplazamiento, fijos abajo a la derecha. */
+/* F8-008 — Atajos de desplazamiento. En móvil van al final del flujo; en
+   escritorio son fijos abajo a la derecha y el shell reserva su carril. */
 .scroll-controls {
-  position: fixed;
-  right: var(--space-4);
-  bottom: var(--space-4);
-  z-index: 30;
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
+  justify-content: center;
   gap: var(--space-2);
+  margin-top: var(--space-4);
 }
 
 .scroll-control {
@@ -2932,7 +2938,7 @@ input[type='range'] {
 
 .song-recorder-hint {
   margin: 1rem 0 0;
-  font-size: 0.85rem;
+  font-size: var(--type-sm);
 }
 
 .songs-library {
@@ -2960,7 +2966,7 @@ input[type='range'] {
 
 .song-card h3 {
   margin: 0 0 0.25rem;
-  font-size: 1rem;
+  font-size: var(--type-base);
 }
 
 .song-card p {
@@ -3177,7 +3183,7 @@ progress::-moz-progress-bar {
   display: flex;
   align-items: center;
   gap: var(--space-2);
-  font-size: 1.5rem;
+  font-size: var(--type-lg);
   font-weight: 700;
   letter-spacing: -0.03em;
 }
@@ -3273,10 +3279,7 @@ progress::-moz-progress-bar {
 }
 
   .site-nav ul {
-    flex-wrap: nowrap;
-    overflow-x: auto;
     padding-bottom: var(--space-2);
-    scrollbar-width: none;
   }
 
   .site-nav a {
@@ -3285,7 +3288,7 @@ progress::-moz-progress-bar {
 
   .midi-status,
   .notice {
-    font-size: 0.875rem;
+    font-size: var(--type-sm);
   }
 }
 
@@ -3317,7 +3320,7 @@ progress::-moz-progress-bar {
 }
 
 .module-heading h3 {
-  font-size: 1.15rem;
+  font-size: var(--type-md);
   letter-spacing: -0.015em;
 }
 
@@ -3326,7 +3329,7 @@ progress::-moz-progress-bar {
   padding: 0.15rem 0.45rem;
   background: var(--surface-container);
   color: var(--on-primary-container);
-  font-size: 0.8rem;
+  font-size: var(--type-xs);
 }
 
 .lesson-row {
@@ -3359,7 +3362,7 @@ progress::-moz-progress-bar {
   padding: 0.2rem 0.6rem;
   background: var(--badge-surface);
   color: var(--on-badge);
-  font-size: 0.8rem;
+  font-size: var(--type-xs);
 }
 
 .lesson-player {
@@ -3385,7 +3388,7 @@ progress::-moz-progress-bar {
 }
 
 .lesson-section h2 {
-  font-size: 1.25rem;
+  font-size: var(--type-md);
   letter-spacing: -0.015em;
 }
 
@@ -3589,7 +3592,7 @@ input:focus-visible {
   display: flex;
   justify-content: center;
   font-family: var(--font-display);
-  font-size: clamp(2rem, 4vw, 3rem);
+  font-size: clamp(var(--type-lg), 3vw, var(--type-xl));
   font-weight: 600;
   letter-spacing: -0.01em;
 }
@@ -3655,9 +3658,13 @@ input:focus-visible {
   padding: 0;
 }
 
+.accent-field {
+  grid-column: 1 / -1;
+}
+
 .accent-swatch {
-  width: 2.5rem;
-  height: 2.5rem;
+  width: var(--touch-min);
+  height: var(--touch-min);
   border-radius: var(--radius-lg);
   border: 2px solid var(--border);
   cursor: pointer;
@@ -3692,9 +3699,8 @@ input:focus-visible {
 
 .tablist {
   display: flex;
+  flex-wrap: wrap;
   gap: var(--space-2);
-  overflow-x: auto;
-  scrollbar-width: thin;
   padding: var(--space-1) var(--space-2) var(--space-2);
   border-bottom: 1px solid var(--border);
 }
@@ -3766,5 +3772,340 @@ input:focus-visible {
   to {
     opacity: 1;
     transform: none;
+  }
+}
+
+/* F8-008 — En escritorio los atajos de desplazamiento vuelven a ser fijos
+   sobre el contenido; en móvil siguen al final del flujo. */
+@media (min-width: 60rem) {
+  .scroll-controls {
+    position: fixed;
+    right: var(--space-4);
+    bottom: var(--space-4);
+    z-index: 30;
+    flex-direction: column;
+    margin-top: 0;
+  }
+}
+
+/* ── Jerarquía de superficies de la lección ──
+   La prosa no es una tarjeta; los medios, la práctica y el callout sí. */
+.lesson-section.lesson-text {
+  padding: var(--space-4) 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.lesson-section.lesson-score,
+.lesson-section.lesson-keyboard,
+.lesson-section.lesson-audio {
+  background: var(--surface-container-low);
+  box-shadow: none;
+}
+
+.lesson-section.lesson-exercise {
+  border-color: color-mix(in srgb, var(--primary) 35%, var(--border));
+  background: color-mix(in srgb, var(--primary-container) 28%, var(--bg-panel));
+}
+
+.lesson-section.lesson-callout {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.lesson-callout aside {
+  background: color-mix(in srgb, var(--primary-container) 30%, var(--bg-panel));
+}
+
+/* Un solo sistema no necesita todo el ancho de la tarjeta. */
+.lesson-section.lesson-score .staff-scroll {
+  max-width: 56rem;
+  margin-inline: auto;
+}
+
+/* ── Repertorio: filtros y objetivos táctiles ── */
+.repertoire-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--space-3);
+  margin: var(--space-4) 0 var(--space-2);
+}
+
+.repertoire-search {
+  flex: 1 1 16rem;
+  max-width: 24rem;
+}
+
+.repertoire-levels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.filter-chip {
+  min-height: var(--touch-min);
+  padding: 0 var(--space-4);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.filter-chip[aria-pressed='true'] {
+  border-color: transparent;
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+.repertoire-count {
+  margin: 0 0 var(--space-2) auto;
+}
+
+.repertoire-card h2 a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--touch-min);
+}
+
+/* ── Ajustes: secciones con encabezado dentro de la rejilla ── */
+.settings-grid > h3 {
+  grid-column: 1 / -1;
+  margin: var(--space-2) 0 0;
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--border);
+  font-size: var(--type-md);
+  letter-spacing: -0.01em;
+}
+
+.settings-grid > h3:first-child {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+
+/* ── Preferencias de contraste ── */
+@media (prefers-contrast: more) {
+  :root {
+    --border: color-mix(in srgb, var(--text) 38%, var(--bg));
+    --outline-variant: color-mix(in srgb, var(--text) 45%, var(--bg));
+    --muted: color-mix(in srgb, var(--text) 82%, var(--bg));
+    --staff-divider: color-mix(in srgb, var(--staff-ink) 60%, var(--staff-bg));
+  }
+}
+
+@media (forced-colors: active) {
+  .button,
+  .button-primary,
+  .button-secondary,
+  .filter-chip,
+  .tab,
+  .scroll-control,
+  .accent-swatch {
+    border: 1px solid ButtonText;
+  }
+
+  .tab[aria-selected='true'],
+  .filter-chip[aria-pressed='true'],
+  .accent-swatch.selected {
+    background: Highlight;
+    color: HighlightText;
+  }
+
+  .piano-key-white {
+    border: 1px solid ButtonText;
+  }
+
+  .piano-key-black {
+    border: 1px solid CanvasText;
+  }
+}
+
+/* ==========================================================================
+   PNB — Protocolo de controles sin borde (toda la UI)
+   La superficie es el control: sin borde ni sombra, contraste por fondo.
+   Origen: skill diseno-visual de SinNotas; adaptado a los tokens de PianoToday.
+   ========================================================================== */
+:root {
+  --pnb-surface: var(--bg-panel);
+  --pnb-fill: 30%;
+  --pnb-fill-hover: 40%;
+  --pnb-text: color-mix(in srgb, var(--accent) 55%, var(--text));
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --pnb-fill: 22%;
+    --pnb-fill-hover: 32%;
+  }
+}
+
+:root[data-theme='dark'] {
+  --pnb-fill: 22%;
+  --pnb-fill-hover: 32%;
+}
+
+/* Contenedores: la superficie distingue, no el borde. */
+.panel,
+.module-card,
+.lesson-section,
+.exercise-card,
+.review-item,
+.review-session,
+.practice-block,
+.stat-card,
+.data-card,
+.teacher-notice,
+.load-panel,
+.hero,
+.course-overview,
+.lesson-completion,
+.repertoire-card,
+.settings-panel,
+.midi-status,
+.midi-diagnostics,
+.exercise-choices,
+.task-checklist,
+.review-assessment,
+.practice-durations,
+.audio-status,
+.beat,
+.task-beat,
+.progression-player,
+.style-map-entry,
+.repertoire-player-controls fieldset,
+.keyboard-keys,
+.staff-scroll {
+  border: 0;
+  box-shadow: none;
+}
+
+/* Controles de acción: relleno de acento sobre la superficie del contenedor. */
+.site-nav a,
+.button,
+.button-secondary,
+.filter-chip,
+.scroll-control,
+.tab,
+.page-actions a,
+.page-actions button,
+.lesson-nav a,
+.review-rating,
+.exercise-choice {
+  border: 0;
+  box-shadow: none;
+  border-radius: var(--radius-md);
+  background: color-mix(in srgb, var(--accent) var(--pnb-fill), var(--pnb-surface));
+  color: var(--pnb-text);
+}
+
+/* Estados plenos: acento sólido y texto de contraste. */
+.button-primary,
+.tab[aria-selected='true'],
+.filter-chip[aria-pressed='true'],
+.site-nav a[aria-current='page'] {
+  background: var(--accent);
+  color: var(--on-primary);
+}
+
+.site-nav a:hover,
+.button:hover,
+.button-secondary:hover,
+.filter-chip:hover,
+.scroll-control:hover,
+.tab:hover,
+.page-actions a:hover,
+.page-actions button:hover,
+.lesson-nav a:hover,
+.review-rating:hover,
+.exercise-choice:hover {
+  background: color-mix(in srgb, var(--accent) var(--pnb-fill-hover), var(--pnb-surface));
+  color: var(--pnb-text);
+}
+
+.button-primary:hover {
+  background: color-mix(in srgb, var(--accent) 88%, var(--text));
+  color: var(--on-primary);
+}
+
+.button:disabled,
+.button-primary:disabled,
+.button-secondary:disabled,
+.review-rating:disabled {
+  border: 0;
+  box-shadow: none;
+  background: color-mix(in srgb, var(--accent) calc(var(--pnb-fill) / 2), var(--pnb-surface));
+  color: var(--pnb-text);
+  opacity: 0.6;
+}
+
+/* Campos: superficie hundida, sin borde ni apariencia nativa. */
+select,
+.field select,
+.field input[type='number'],
+.field input[type='text'],
+.keymap-row input,
+.repertoire-player-controls select,
+.exercise-chord-style select,
+.exercise-written input,
+.review-assessment select,
+.repertoire-search input,
+input[type='search'],
+input[type='text'],
+input[type='number'],
+textarea {
+  border: 0;
+  box-shadow: none;
+  border-radius: var(--radius-md);
+  background: var(--surface-container-low);
+  color: var(--text);
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+input[type='search']::-webkit-search-decoration,
+input[type='search']::-webkit-search-cancel-button {
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+/* El teclado de piano y las muestras de color conservan su contrato visual. */
+.accent-swatch {
+  border-radius: var(--radius-md);
+}
+
+.status-pill {
+  border: 0;
+  background: var(--badge-surface);
+  color: var(--on-badge);
+}
+
+/* Después de PNB: en forced-colors los bordes de sistema vuelven a mandar. */
+@media (forced-colors: active) {
+  .button,
+  .button-primary,
+  .button-secondary,
+  .filter-chip,
+  .tab,
+  .scroll-control,
+  .site-nav a,
+  .review-rating,
+  .exercise-choice {
+    border: 1px solid ButtonText;
+  }
+
+  .button-primary,
+  .tab[aria-selected='true'],
+  .filter-chip[aria-pressed='true'],
+  .site-nav a[aria-current='page'] {
+    background: Highlight;
+    color: HighlightText;
   }
 }

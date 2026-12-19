@@ -30,6 +30,8 @@ export function RepertoirePage() {
   const { t } = useSettings()
   const [state, setState] = useState<CatalogState>({ status: 'loading' })
   const [request, setRequest] = useState(0)
+  const [level, setLevel] = useState<number | 'all'>('all')
+  const [query, setQuery] = useState('')
 
   useEffect(() => {
     let cancelled = false
@@ -46,6 +48,17 @@ export function RepertoirePage() {
       cancelled = true
     }
   }, [request])
+
+  const pieces = state.status === 'ready' ? state.pieces : []
+  const levels = [...new Set(pieces.map((piece) => piece.level))].sort((a, b) => a - b)
+  const needle = query.trim().toLowerCase()
+  const visiblePieces = pieces.filter(
+    (piece) =>
+      (level === 'all' || piece.level === level) &&
+      (needle === '' ||
+        piece.title.toLowerCase().includes(needle) ||
+        piece.composerDisplay.toLowerCase().includes(needle)),
+  )
 
   return (
     <main className="page repertoire-page" aria-labelledby="repertoire-title">
@@ -87,24 +100,73 @@ export function RepertoirePage() {
       ) : null}
 
       {state.status === 'ready' && state.pieces.length > 0 ? (
-        <ul className="repertoire-list">
-          {state.pieces.map((piece) => (
-            <li key={piece.id} className="panel repertoire-card">
-              <p className="eyebrow">
-                {t('repertoire.level', { level: piece.level })}
-                {' · '}
-                {t(licensePresentation(piece.license.license).labelKey)}
-              </p>
-              <h2>
-                <a href={pieceHash(piece.id)}>{piece.title}</a>
-              </h2>
-              <p className="muted">{piece.composerDisplay}</p>
-              <p className="page-actions">
-                <a href={pieceHash(piece.id)}>{t('repertoire.open')}</a>
-              </p>
-            </li>
-          ))}
-        </ul>
+        <>
+          <div className="repertoire-filters">
+            <label className="field repertoire-search">
+              <span>{t('repertoire.search')}</span>
+              <input
+                type="search"
+                value={query}
+                onChange={(event) => setQuery(event.target.value)}
+                placeholder={t('repertoire.searchPlaceholder')}
+              />
+            </label>
+            <div
+              className="repertoire-levels"
+              role="group"
+              aria-label={t('repertoire.filter.level')}
+            >
+              <button
+                type="button"
+                className="filter-chip"
+                aria-pressed={level === 'all'}
+                onClick={() => setLevel('all')}
+              >
+                {t('repertoire.filter.all')}
+              </button>
+              {levels.map((value) => (
+                <button
+                  key={value}
+                  type="button"
+                  className="filter-chip"
+                  aria-pressed={level === value}
+                  onClick={() => setLevel(value)}
+                >
+                  {t('repertoire.level', { level: value })}
+                </button>
+              ))}
+            </div>
+            <p className="muted repertoire-count" role="status">
+              {t('repertoire.results', {
+                shown: visiblePieces.length,
+                total: state.pieces.length,
+              })}
+            </p>
+          </div>
+
+          {visiblePieces.length === 0 ? (
+            <p className="muted">{t('repertoire.filter.empty')}</p>
+          ) : (
+            <ul className="repertoire-list">
+              {visiblePieces.map((piece) => (
+                <li key={piece.id} className="panel repertoire-card">
+                  <p className="eyebrow">
+                    {t('repertoire.level', { level: piece.level })}
+                    {' · '}
+                    {t(licensePresentation(piece.license.license).labelKey)}
+                  </p>
+                  <h2>
+                    <a href={pieceHash(piece.id)}>{piece.title}</a>
+                  </h2>
+                  <p className="muted">{piece.composerDisplay}</p>
+                  <p className="page-actions">
+                    <a href={pieceHash(piece.id)}>{t('repertoire.open')}</a>
+                  </p>
+                </li>
+              ))}
+            </ul>
+          )}
+        </>
       ) : null}
     </main>
   )

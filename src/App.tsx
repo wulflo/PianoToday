@@ -147,7 +147,6 @@ function AppShell() {
 
       <MidiStatusBar />
       <PwaStatus />
-      <ScrollControls />
 
       <ErrorBoundary
         key={routeKey}
@@ -166,6 +165,8 @@ function AppShell() {
           <a href={ATTRIBUTIONS_HASH}>{t('app.credits')}</a>
         </p>
       </footer>
+
+      <ScrollControls />
     </div>
   )
 }

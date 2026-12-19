@@ -1,10 +1,13 @@
 /**
  * F8-008 — Atajos de desplazamiento al inicio y al final de la página.
  *
- * Botones fijos en la esquina inferior izquierda. No cambian la ruta ni el
- * estado de la app: solo llaman a `window.scrollTo` con el comportamiento
- * suave salvo que el sistema pida movimiento reducido.
+ * Solo se muestran si la página puede desplazarse. En móvil van al final del
+ * flujo; en escritorio son fijos abajo a la derecha y el shell reserva su
+ * carril para que no tapen contenido. No cambian la ruta ni el estado de la
+ * app: solo llaman a `window.scrollTo` con el comportamiento suave salvo que
+ * el sistema pida movimiento reducido.
  */
+import { useEffect, useState } from 'react'
 import { useSettings } from '../state/settings'
 
 function prefersReducedMotion(): boolean {
@@ -16,6 +19,27 @@ function prefersReducedMotion(): boolean {
 
 export function ScrollControls() {
   const { t } = useSettings()
+  const [canScroll, setCanScroll] = useState(true)
+
+  useEffect(() => {
+    const check = () => {
+      setCanScroll(document.documentElement.scrollHeight > window.innerHeight + 1)
+    }
+
+    check()
+    window.addEventListener('resize', check)
+
+    let observer: ResizeObserver | undefined
+    if (typeof ResizeObserver !== 'undefined') {
+      observer = new ResizeObserver(check)
+      observer.observe(document.body)
+    }
+
+    return () => {
+      window.removeEventListener('resize', check)
+      observer?.disconnect()
+    }
+  }, [])
 
   const goTo = (bottom: boolean) => {
     window.scrollTo({
@@ -23,6 +47,8 @@ export function ScrollControls() {
       behavior: prefersReducedMotion() ? 'auto' : 'smooth',
     })
   }
+
+  if (!canScroll) return null
 
   return (
     <div className="scroll-controls" role="group" aria-label={t('scroll.group')}>

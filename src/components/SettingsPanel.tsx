@@ -52,6 +52,7 @@ export function SettingsPanel({ labelledBy }: SettingsPanelProps = {}) {
       )}
 
       <div className="settings-grid">
+        <h3>{t('settings.group.appearance')}</h3>
         <label className="field">
           <span>{t('settings.notation')}</span>
           <select
@@ -97,7 +98,7 @@ export function SettingsPanel({ labelledBy }: SettingsPanelProps = {}) {
           </select>
         </label>
 
-        <label className="field">
+        <label className="field accent-field">
           <span>{t('settings.accentColor')}</span>
           <div className="accent-picker">
             {ACCENT_COLORS.map((color) => (
@@ -114,6 +115,7 @@ export function SettingsPanel({ labelledBy }: SettingsPanelProps = {}) {
           </div>
         </label>
 
+        <h3>{t('settings.group.audio')}</h3>
         <label className="field">
           <span>
             {t('settings.volume')} ({settings.volumeDb} dB)
@@ -142,6 +144,7 @@ export function SettingsPanel({ labelledBy }: SettingsPanelProps = {}) {
           />
         </label>
 
+        <h3>{t('settings.group.review')}</h3>
         <label className="field">
           <span>
             {t('settings.retention')}:{' '}
@@ -207,6 +210,7 @@ export function SettingsPanel({ labelledBy }: SettingsPanelProps = {}) {
           <span className="muted">{t('settings.fuzz.help')}</span>
         </div>
 
+        <h3>{t('settings.group.lessons')}</h3>
         <div className="field">
           <label className="checkbox">
             <input

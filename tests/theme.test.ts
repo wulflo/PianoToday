@@ -156,9 +156,12 @@ describe('F3-004a — El pentagrama se adapta al tema', () => {
     expect(block('.site-header {')).toContain('margin-inline:')
     expect(block('.brand-text {')).toContain('color: var(--accent)')
     expect(block('a:any-link {')).toContain('color: var(--accent)')
-    expect(block('.scroll-controls {')).toContain('position: fixed')
-    expect(block('.scroll-controls {')).toContain('right: var(--space-4)')
-    expect(block('.scroll-controls {')).toContain('flex-direction: column')
+    expect(block('.scroll-controls {')).toContain('display: flex')
+    expect(block('.scroll-controls {')).not.toContain('position: fixed')
+    const desktopScroll = css.slice(css.lastIndexOf('@media (min-width: 60rem)'))
+    expect(desktopScroll).toContain('position: fixed')
+    expect(desktopScroll).toContain('right: var(--space-4)')
+    expect(desktopScroll).toContain('flex-direction: column')
     expect(block('.scroll-control {')).toContain('color: var(--accent)')
     expect(block('.scroll-control {')).toContain('width: var(--touch-min)')
   })
@@ -225,7 +228,7 @@ describe('F6-036 — Teclado estable y resaltado legible', () => {
       /\.piano-key-white\[data-highlighted='true'\]:not\(\.is-pressed\)\s*\{[^}]*background/,
     )
     expect(css).toMatch(
-      /\.piano-key-white \.key-fingering\s*\{[^}]*top:\s*auto[^}]*bottom:\s*1\.35rem[^}]*left:\s*0\.3rem/,
+      /\.piano-key-white \.key-fingering\s*\{[^}]*top:\s*auto[^}]*bottom:\s*2rem[^}]*left:\s*0\.3rem/,
     )
     expect(css).toMatch(/\.key-fingering\s*\{[^}]*flex-direction:\s*column/)
     expect(css).toMatch(/\.keyboard-keys\s*\{[^}]*height:\s*10rem/)
